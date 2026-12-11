@@ -252,19 +252,19 @@ long.study2 = items.study2 %>%
   summarise(score = mean(rating, na.rm = TRUE), .groups = "drop") %>%
   mutate(vignette = factor(vignette))
 
-supplied.study2 = df.study2 %>%
+clean_scores.study2 = df.study2 %>%
   select(participant, matches("^(Sab|De)V[123]Avg$")) %>%
   pivot_longer(-participant,
                names_to = c("outcome", "vignette"),
                names_pattern = "(Sab|De)V([123])Avg",
-               values_to = "supplied") %>%
+               values_to = "clean_score") %>%
   mutate(outcome = recode(outcome, Sab = "sabotage", De = "deescalation"),
          vignette = factor(vignette))
 
-check.study2 = left_join(long.study2, supplied.study2,
+check.study2 = left_join(long.study2, clean_scores.study2,
                        by = c("participant", "outcome", "vignette"))
 stopifnot(all(is.finite(check.study2$score)),
-          all(abs(check.study2$score - check.study2$supplied) < 1e-6))
+          all(abs(check.study2$score - check.study2$clean_score) < 1e-6))
 
 df.study2 = df.study2 %>%
   left_join(long.study2 %>%
@@ -439,19 +439,19 @@ long.study3a = items.study3a %>%
   summarise(score = mean(rating, na.rm = TRUE), .groups = "drop") %>%
   mutate(vignette = factor(vignette))
 
-supplied.study3a = df.study3a %>%
+clean_scores.study3a = df.study3a %>%
   select(participant, matches("^(Sab|De)V[123]Avg$")) %>%
   pivot_longer(-participant,
                names_to = c("outcome", "vignette"),
                names_pattern = "(Sab|De)V([123])Avg",
-               values_to = "supplied") %>%
+               values_to = "clean_score") %>%
   mutate(outcome = recode(outcome, Sab = "sabotage", De = "deescalation"),
          vignette = factor(vignette))
 
-check.study3a = left_join(long.study3a, supplied.study3a,
+check.study3a = left_join(long.study3a, clean_scores.study3a,
                        by = c("participant", "outcome", "vignette"))
 stopifnot(all(is.finite(check.study3a$score)),
-          all(abs(check.study3a$score - check.study3a$supplied) < 1e-6))
+          all(abs(check.study3a$score - check.study3a$clean_score) < 1e-6))
 
 df.study3a = df.study3a %>%
   left_join(long.study3a %>%
@@ -673,19 +673,19 @@ long.study3b = items.study3b %>%
   summarise(score = mean(rating, na.rm = TRUE), .groups = "drop") %>%
   mutate(vignette = factor(vignette))
 
-supplied.study3b = df.study3b %>%
+clean_scores.study3b = df.study3b %>%
   select(participant, matches("^(Sab|De)V[123]Avg$")) %>%
   pivot_longer(-participant,
                names_to = c("outcome", "vignette"),
                names_pattern = "(Sab|De)V([123])Avg",
-               values_to = "supplied") %>%
+               values_to = "clean_score") %>%
   mutate(outcome = recode(outcome, Sab = "sabotage", De = "deescalation"),
          vignette = factor(vignette))
 
-check.study3b = left_join(long.study3b, supplied.study3b,
+check.study3b = left_join(long.study3b, clean_scores.study3b,
                        by = c("participant", "outcome", "vignette"))
 stopifnot(all(is.finite(check.study3b$score)),
-          all(abs(check.study3b$score - check.study3b$supplied) < 1e-6))
+          all(abs(check.study3b$score - check.study3b$clean_score) < 1e-6))
 
 df.study3b = df.study3b %>%
   left_join(long.study3b %>%
@@ -1150,17 +1150,17 @@ raw = read_csv("../../data/supplementary/study1/raw.csv",
                name_repair = ~ make.unique(str_trim(.x))) %>%
   slice(-(1:2)) # Qualtrics question labels and import identifiers
 
-source = read_csv("../../data/supplementary/study1/supplied_cleaned.csv",
+clean = read_csv("../../data/supplementary/study1/clean.csv",
                   col_types = cols(.default = col_character())) %>%
-  slice(-1) %>% # Supplied response-code row
+  slice(-1) %>% # Response-code row
   rename_with(str_trim) %>%
   mutate(across(c(Condition, ExclusionReason, Exclusion), as.numeric))
 
-selected = source %>% filter(Exclusion == 0)
+selected = clean %>% filter(Exclusion == 0)
 stopifnot(!anyDuplicated(raw$ResponseId), !anyDuplicated(selected$ID),
           all(selected$ID %in% raw$ResponseId))
 
-# Join in the supplied participant order to preserve the bootstrap draws.
+# Keep participants in clean-file order to preserve the bootstrap draws.
 raw = selected %>% select(participant = ID) %>%
   left_join(raw, by = c("participant" = "ResponseId"))
 df = selected %>%
@@ -1275,18 +1275,18 @@ story_scores = mapped %>%
   group_by(participant, measure, vignette) %>%
   summarise(score = mean(value, na.rm = TRUE), .groups = "drop")
 
-supplied_scores = selected %>%
+clean_scores = selected %>%
   select(participant = ID, matches("V[123]Avg$")) %>%
   mutate(across(-participant, as.numeric)) %>%
   pivot_longer(-participant, names_to = c("measure", "vignette"),
-               names_pattern = "(.*)V([123])Avg", values_to = "supplied")
+               names_pattern = "(.*)V([123])Avg", values_to = "clean_score")
 
 score_checks = story_scores %>%
-  left_join(supplied_scores, by = c("participant", "measure", "vignette")) %>%
+  left_join(clean_scores, by = c("participant", "measure", "vignette")) %>%
   group_by(measure, vignette) %>%
-  summarise(maximum_difference_from_supplied = max(abs(score - supplied))) %>%
+  summarise(maximum_score_difference = max(abs(score - clean_score))) %>%
   mutate(vignette = as.numeric(vignette))
-stopifnot(all(score_checks$maximum_difference_from_supplied < .001))
+stopifnot(all(score_checks$maximum_score_difference < .001))
 
 # Average answered items within each story, then weight stories equally.
 df = df %>%
@@ -1425,17 +1425,17 @@ raw = read_csv("../../data/supplementary/study2/raw.csv",
                name_repair = ~ make.unique(str_trim(.x))) %>%
   slice(-(1:2)) # Qualtrics question labels and import identifiers
 
-source = read_csv("../../data/supplementary/study2/supplied_cleaned.csv",
+clean = read_csv("../../data/supplementary/study2/clean.csv",
                   col_types = cols(.default = col_character())) %>%
-  slice(-1) %>% # Supplied response-code row
+  slice(-1) %>% # Response-code row
   rename_with(str_trim) %>%
   mutate(across(c(Condition, ExclusionReason, Exclusion), as.numeric))
 
-selected = source %>% filter(Exclusion == 0)
+selected = clean %>% filter(Exclusion == 0)
 stopifnot(!anyDuplicated(raw$ResponseId), !anyDuplicated(selected$ID),
           all(selected$ID %in% raw$ResponseId))
 
-# Join in the supplied participant order to preserve the bootstrap draws.
+# Keep participants in clean-file order to preserve the bootstrap draws.
 raw = selected %>% select(participant = ID) %>%
   left_join(raw, by = c("participant" = "ResponseId"))
 df = selected %>%
@@ -1532,18 +1532,18 @@ story_scores = mapped %>%
   group_by(participant, measure, vignette) %>%
   summarise(score = mean(value, na.rm = TRUE), .groups = "drop")
 
-supplied_scores = selected %>%
+clean_scores = selected %>%
   select(participant = ID, matches("V[123]Avg$")) %>%
   mutate(across(-participant, as.numeric)) %>%
   pivot_longer(-participant, names_to = c("measure", "vignette"),
-               names_pattern = "(.*)V([123])Avg", values_to = "supplied")
+               names_pattern = "(.*)V([123])Avg", values_to = "clean_score")
 
 score_checks = story_scores %>%
-  left_join(supplied_scores, by = c("participant", "measure", "vignette")) %>%
+  left_join(clean_scores, by = c("participant", "measure", "vignette")) %>%
   group_by(measure, vignette) %>%
-  summarise(maximum_difference_from_supplied = max(abs(score - supplied))) %>%
+  summarise(maximum_score_difference = max(abs(score - clean_score))) %>%
   mutate(vignette = as.numeric(vignette))
-stopifnot(all(score_checks$maximum_difference_from_supplied < .001))
+stopifnot(all(score_checks$maximum_score_difference < .001))
 
 # Average answered items within each story, then weight stories equally.
 df = df %>%
@@ -1633,7 +1633,7 @@ results$supplementary_study2$anova = anova_results
 
 ```{r supplementary_study2-second-check}
 
-# The supplied sample retains 27 failures; apply the registered second attention check.
+# The clean data retain 27 participants who failed the second check; apply the registered second attention check.
 strict = df[as.numeric(selected$DifferentCheck) == 2, ]
 strict$participant = droplevels(strict$participant)
 stopifnot(nrow(strict) == 232)
@@ -1787,17 +1787,17 @@ raw = read_csv("../../data/supplementary/study3/raw.csv",
                name_repair = ~ make.unique(str_trim(.x))) %>%
   slice(-(1:2)) # Qualtrics question labels and import identifiers
 
-source = read_csv("../../data/supplementary/study3/supplied_cleaned.csv",
+clean = read_csv("../../data/supplementary/study3/clean.csv",
                   col_types = cols(.default = col_character())) %>%
-  slice(-1) %>% # Supplied response-code row
+  slice(-1) %>% # Response-code row
   rename_with(str_trim) %>%
   mutate(across(c(Condition, ExclusionReason, Exclusion), as.numeric))
 
-selected = source %>% filter(Exclusion == 0)
+selected = clean %>% filter(Exclusion == 0)
 stopifnot(!anyDuplicated(raw$ResponseId), !anyDuplicated(selected$ID),
           all(selected$ID %in% raw$ResponseId))
 
-# Join in the supplied participant order to preserve the bootstrap draws.
+# Keep participants in clean-file order to preserve the bootstrap draws.
 raw = selected %>% select(participant = ID) %>%
   left_join(raw, by = c("participant" = "ResponseId"))
 df = selected %>%
@@ -1894,18 +1894,18 @@ story_scores = mapped %>%
   group_by(participant, measure, vignette) %>%
   summarise(score = mean(value, na.rm = TRUE), .groups = "drop")
 
-supplied_scores = selected %>%
+clean_scores = selected %>%
   select(participant = ID, matches("V[123]Avg$")) %>%
   mutate(across(-participant, as.numeric)) %>%
   pivot_longer(-participant, names_to = c("measure", "vignette"),
-               names_pattern = "(.*)V([123])Avg", values_to = "supplied")
+               names_pattern = "(.*)V([123])Avg", values_to = "clean_score")
 
 score_checks = story_scores %>%
-  left_join(supplied_scores, by = c("participant", "measure", "vignette")) %>%
+  left_join(clean_scores, by = c("participant", "measure", "vignette")) %>%
   group_by(measure, vignette) %>%
-  summarise(maximum_difference_from_supplied = max(abs(score - supplied))) %>%
+  summarise(maximum_score_difference = max(abs(score - clean_score))) %>%
   mutate(vignette = as.numeric(vignette))
-stopifnot(all(score_checks$maximum_difference_from_supplied < .001))
+stopifnot(all(score_checks$maximum_score_difference < .001))
 
 # Average answered items within each story, then weight stories equally.
 df = df %>%
@@ -2088,17 +2088,17 @@ raw = read_csv("../../data/supplementary/study4/raw.csv",
                name_repair = ~ make.unique(str_trim(.x))) %>%
   slice(-(1:2)) # Qualtrics question labels and import identifiers
 
-source = read_csv("../../data/supplementary/study4/supplied_cleaned.csv",
+clean = read_csv("../../data/supplementary/study4/clean.csv",
                   col_types = cols(.default = col_character())) %>%
-  slice(-1) %>% # Supplied response-code row
+  slice(-1) %>% # Response-code row
   rename_with(str_trim) %>%
   mutate(across(c(Condition, ExclusionReason, Exclusion), as.numeric))
 
-selected = source %>% filter(Exclusion == 0)
+selected = clean %>% filter(Exclusion == 0)
 stopifnot(!anyDuplicated(raw$ResponseId), !anyDuplicated(selected$ID),
           all(selected$ID %in% raw$ResponseId))
 
-# Join in the supplied participant order to preserve the bootstrap draws.
+# Keep participants in clean-file order to preserve the bootstrap draws.
 raw = selected %>% select(participant = ID) %>%
   left_join(raw, by = c("participant" = "ResponseId"))
 df = selected %>%
@@ -2195,18 +2195,18 @@ story_scores = mapped %>%
   group_by(participant, measure, vignette) %>%
   summarise(score = mean(value, na.rm = TRUE), .groups = "drop")
 
-supplied_scores = selected %>%
+clean_scores = selected %>%
   select(participant = ID, matches("V[123]Avg$")) %>%
   mutate(across(-participant, as.numeric)) %>%
   pivot_longer(-participant, names_to = c("measure", "vignette"),
-               names_pattern = "(.*)V([123])Avg", values_to = "supplied")
+               names_pattern = "(.*)V([123])Avg", values_to = "clean_score")
 
 score_checks = story_scores %>%
-  left_join(supplied_scores, by = c("participant", "measure", "vignette")) %>%
+  left_join(clean_scores, by = c("participant", "measure", "vignette")) %>%
   group_by(measure, vignette) %>%
-  summarise(maximum_difference_from_supplied = max(abs(score - supplied))) %>%
+  summarise(maximum_score_difference = max(abs(score - clean_score))) %>%
   mutate(vignette = as.numeric(vignette))
-stopifnot(all(score_checks$maximum_difference_from_supplied < .001))
+stopifnot(all(score_checks$maximum_score_difference < .001))
 
 # Average answered items within each story, then weight stories equally.
 df = df %>%

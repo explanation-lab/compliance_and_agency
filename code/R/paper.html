@@ -1878,19 +1878,19 @@ border-radius: 0px;
 <span id="cb18-14"><a href="#cb18-14" tabindex="-1"></a>  <span class="fu">summarise</span>(<span class="at">score =</span> <span class="fu">mean</span>(rating, <span class="at">na.rm =</span> <span class="cn">TRUE</span>), <span class="at">.groups =</span> <span class="st">&quot;drop&quot;</span>) <span class="sc">%&gt;%</span></span>
 <span id="cb18-15"><a href="#cb18-15" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">vignette =</span> <span class="fu">factor</span>(vignette))</span>
 <span id="cb18-16"><a href="#cb18-16" tabindex="-1"></a></span>
-<span id="cb18-17"><a href="#cb18-17" tabindex="-1"></a>supplied.study2 <span class="ot">=</span> df.study2 <span class="sc">%&gt;%</span></span>
+<span id="cb18-17"><a href="#cb18-17" tabindex="-1"></a>clean_scores.study2 <span class="ot">=</span> df.study2 <span class="sc">%&gt;%</span></span>
 <span id="cb18-18"><a href="#cb18-18" tabindex="-1"></a>  <span class="fu">select</span>(participant, <span class="fu">matches</span>(<span class="st">&quot;^(Sab|De)V[123]Avg$&quot;</span>)) <span class="sc">%&gt;%</span></span>
 <span id="cb18-19"><a href="#cb18-19" tabindex="-1"></a>  <span class="fu">pivot_longer</span>(<span class="sc">-</span>participant,</span>
 <span id="cb18-20"><a href="#cb18-20" tabindex="-1"></a>               <span class="at">names_to =</span> <span class="fu">c</span>(<span class="st">&quot;outcome&quot;</span>, <span class="st">&quot;vignette&quot;</span>),</span>
 <span id="cb18-21"><a href="#cb18-21" tabindex="-1"></a>               <span class="at">names_pattern =</span> <span class="st">&quot;(Sab|De)V([123])Avg&quot;</span>,</span>
-<span id="cb18-22"><a href="#cb18-22" tabindex="-1"></a>               <span class="at">values_to =</span> <span class="st">&quot;supplied&quot;</span>) <span class="sc">%&gt;%</span></span>
+<span id="cb18-22"><a href="#cb18-22" tabindex="-1"></a>               <span class="at">values_to =</span> <span class="st">&quot;clean_score&quot;</span>) <span class="sc">%&gt;%</span></span>
 <span id="cb18-23"><a href="#cb18-23" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">outcome =</span> <span class="fu">recode</span>(outcome, <span class="at">Sab =</span> <span class="st">&quot;sabotage&quot;</span>, <span class="at">De =</span> <span class="st">&quot;deescalation&quot;</span>),</span>
 <span id="cb18-24"><a href="#cb18-24" tabindex="-1"></a>         <span class="at">vignette =</span> <span class="fu">factor</span>(vignette))</span>
 <span id="cb18-25"><a href="#cb18-25" tabindex="-1"></a></span>
-<span id="cb18-26"><a href="#cb18-26" tabindex="-1"></a>check.study2 <span class="ot">=</span> <span class="fu">left_join</span>(long.study2, supplied.study2,</span>
+<span id="cb18-26"><a href="#cb18-26" tabindex="-1"></a>check.study2 <span class="ot">=</span> <span class="fu">left_join</span>(long.study2, clean_scores.study2,</span>
 <span id="cb18-27"><a href="#cb18-27" tabindex="-1"></a>                       <span class="at">by =</span> <span class="fu">c</span>(<span class="st">&quot;participant&quot;</span>, <span class="st">&quot;outcome&quot;</span>, <span class="st">&quot;vignette&quot;</span>))</span>
 <span id="cb18-28"><a href="#cb18-28" tabindex="-1"></a><span class="fu">stopifnot</span>(<span class="fu">all</span>(<span class="fu">is.finite</span>(check.study2<span class="sc">$</span>score)),</span>
-<span id="cb18-29"><a href="#cb18-29" tabindex="-1"></a>          <span class="fu">all</span>(<span class="fu">abs</span>(check.study2<span class="sc">$</span>score <span class="sc">-</span> check.study2<span class="sc">$</span>supplied) <span class="sc">&lt;</span> <span class="fl">1e-6</span>))</span>
+<span id="cb18-29"><a href="#cb18-29" tabindex="-1"></a>          <span class="fu">all</span>(<span class="fu">abs</span>(check.study2<span class="sc">$</span>score <span class="sc">-</span> check.study2<span class="sc">$</span>clean_score) <span class="sc">&lt;</span> <span class="fl">1e-6</span>))</span>
 <span id="cb18-30"><a href="#cb18-30" tabindex="-1"></a></span>
 <span id="cb18-31"><a href="#cb18-31" tabindex="-1"></a>df.study2 <span class="ot">=</span> df.study2 <span class="sc">%&gt;%</span></span>
 <span id="cb18-32"><a href="#cb18-32" tabindex="-1"></a>  <span class="fu">left_join</span>(long.study2 <span class="sc">%&gt;%</span></span>
@@ -2240,19 +2240,19 @@ border-radius: 0px;
 <span id="cb38-14"><a href="#cb38-14" tabindex="-1"></a>  <span class="fu">summarise</span>(<span class="at">score =</span> <span class="fu">mean</span>(rating, <span class="at">na.rm =</span> <span class="cn">TRUE</span>), <span class="at">.groups =</span> <span class="st">&quot;drop&quot;</span>) <span class="sc">%&gt;%</span></span>
 <span id="cb38-15"><a href="#cb38-15" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">vignette =</span> <span class="fu">factor</span>(vignette))</span>
 <span id="cb38-16"><a href="#cb38-16" tabindex="-1"></a></span>
-<span id="cb38-17"><a href="#cb38-17" tabindex="-1"></a>supplied.study3a <span class="ot">=</span> df.study3a <span class="sc">%&gt;%</span></span>
+<span id="cb38-17"><a href="#cb38-17" tabindex="-1"></a>clean_scores.study3a <span class="ot">=</span> df.study3a <span class="sc">%&gt;%</span></span>
 <span id="cb38-18"><a href="#cb38-18" tabindex="-1"></a>  <span class="fu">select</span>(participant, <span class="fu">matches</span>(<span class="st">&quot;^(Sab|De)V[123]Avg$&quot;</span>)) <span class="sc">%&gt;%</span></span>
 <span id="cb38-19"><a href="#cb38-19" tabindex="-1"></a>  <span class="fu">pivot_longer</span>(<span class="sc">-</span>participant,</span>
 <span id="cb38-20"><a href="#cb38-20" tabindex="-1"></a>               <span class="at">names_to =</span> <span class="fu">c</span>(<span class="st">&quot;outcome&quot;</span>, <span class="st">&quot;vignette&quot;</span>),</span>
 <span id="cb38-21"><a href="#cb38-21" tabindex="-1"></a>               <span class="at">names_pattern =</span> <span class="st">&quot;(Sab|De)V([123])Avg&quot;</span>,</span>
-<span id="cb38-22"><a href="#cb38-22" tabindex="-1"></a>               <span class="at">values_to =</span> <span class="st">&quot;supplied&quot;</span>) <span class="sc">%&gt;%</span></span>
+<span id="cb38-22"><a href="#cb38-22" tabindex="-1"></a>               <span class="at">values_to =</span> <span class="st">&quot;clean_score&quot;</span>) <span class="sc">%&gt;%</span></span>
 <span id="cb38-23"><a href="#cb38-23" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">outcome =</span> <span class="fu">recode</span>(outcome, <span class="at">Sab =</span> <span class="st">&quot;sabotage&quot;</span>, <span class="at">De =</span> <span class="st">&quot;deescalation&quot;</span>),</span>
 <span id="cb38-24"><a href="#cb38-24" tabindex="-1"></a>         <span class="at">vignette =</span> <span class="fu">factor</span>(vignette))</span>
 <span id="cb38-25"><a href="#cb38-25" tabindex="-1"></a></span>
-<span id="cb38-26"><a href="#cb38-26" tabindex="-1"></a>check.study3a <span class="ot">=</span> <span class="fu">left_join</span>(long.study3a, supplied.study3a,</span>
+<span id="cb38-26"><a href="#cb38-26" tabindex="-1"></a>check.study3a <span class="ot">=</span> <span class="fu">left_join</span>(long.study3a, clean_scores.study3a,</span>
 <span id="cb38-27"><a href="#cb38-27" tabindex="-1"></a>                       <span class="at">by =</span> <span class="fu">c</span>(<span class="st">&quot;participant&quot;</span>, <span class="st">&quot;outcome&quot;</span>, <span class="st">&quot;vignette&quot;</span>))</span>
 <span id="cb38-28"><a href="#cb38-28" tabindex="-1"></a><span class="fu">stopifnot</span>(<span class="fu">all</span>(<span class="fu">is.finite</span>(check.study3a<span class="sc">$</span>score)),</span>
-<span id="cb38-29"><a href="#cb38-29" tabindex="-1"></a>          <span class="fu">all</span>(<span class="fu">abs</span>(check.study3a<span class="sc">$</span>score <span class="sc">-</span> check.study3a<span class="sc">$</span>supplied) <span class="sc">&lt;</span> <span class="fl">1e-6</span>))</span>
+<span id="cb38-29"><a href="#cb38-29" tabindex="-1"></a>          <span class="fu">all</span>(<span class="fu">abs</span>(check.study3a<span class="sc">$</span>score <span class="sc">-</span> check.study3a<span class="sc">$</span>clean_score) <span class="sc">&lt;</span> <span class="fl">1e-6</span>))</span>
 <span id="cb38-30"><a href="#cb38-30" tabindex="-1"></a></span>
 <span id="cb38-31"><a href="#cb38-31" tabindex="-1"></a>df.study3a <span class="ot">=</span> df.study3a <span class="sc">%&gt;%</span></span>
 <span id="cb38-32"><a href="#cb38-32" tabindex="-1"></a>  <span class="fu">left_join</span>(long.study3a <span class="sc">%&gt;%</span></span>
@@ -2707,19 +2707,19 @@ border-radius: 0px;
 <span id="cb59-14"><a href="#cb59-14" tabindex="-1"></a>  <span class="fu">summarise</span>(<span class="at">score =</span> <span class="fu">mean</span>(rating, <span class="at">na.rm =</span> <span class="cn">TRUE</span>), <span class="at">.groups =</span> <span class="st">&quot;drop&quot;</span>) <span class="sc">%&gt;%</span></span>
 <span id="cb59-15"><a href="#cb59-15" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">vignette =</span> <span class="fu">factor</span>(vignette))</span>
 <span id="cb59-16"><a href="#cb59-16" tabindex="-1"></a></span>
-<span id="cb59-17"><a href="#cb59-17" tabindex="-1"></a>supplied.study3b <span class="ot">=</span> df.study3b <span class="sc">%&gt;%</span></span>
+<span id="cb59-17"><a href="#cb59-17" tabindex="-1"></a>clean_scores.study3b <span class="ot">=</span> df.study3b <span class="sc">%&gt;%</span></span>
 <span id="cb59-18"><a href="#cb59-18" tabindex="-1"></a>  <span class="fu">select</span>(participant, <span class="fu">matches</span>(<span class="st">&quot;^(Sab|De)V[123]Avg$&quot;</span>)) <span class="sc">%&gt;%</span></span>
 <span id="cb59-19"><a href="#cb59-19" tabindex="-1"></a>  <span class="fu">pivot_longer</span>(<span class="sc">-</span>participant,</span>
 <span id="cb59-20"><a href="#cb59-20" tabindex="-1"></a>               <span class="at">names_to =</span> <span class="fu">c</span>(<span class="st">&quot;outcome&quot;</span>, <span class="st">&quot;vignette&quot;</span>),</span>
 <span id="cb59-21"><a href="#cb59-21" tabindex="-1"></a>               <span class="at">names_pattern =</span> <span class="st">&quot;(Sab|De)V([123])Avg&quot;</span>,</span>
-<span id="cb59-22"><a href="#cb59-22" tabindex="-1"></a>               <span class="at">values_to =</span> <span class="st">&quot;supplied&quot;</span>) <span class="sc">%&gt;%</span></span>
+<span id="cb59-22"><a href="#cb59-22" tabindex="-1"></a>               <span class="at">values_to =</span> <span class="st">&quot;clean_score&quot;</span>) <span class="sc">%&gt;%</span></span>
 <span id="cb59-23"><a href="#cb59-23" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">outcome =</span> <span class="fu">recode</span>(outcome, <span class="at">Sab =</span> <span class="st">&quot;sabotage&quot;</span>, <span class="at">De =</span> <span class="st">&quot;deescalation&quot;</span>),</span>
 <span id="cb59-24"><a href="#cb59-24" tabindex="-1"></a>         <span class="at">vignette =</span> <span class="fu">factor</span>(vignette))</span>
 <span id="cb59-25"><a href="#cb59-25" tabindex="-1"></a></span>
-<span id="cb59-26"><a href="#cb59-26" tabindex="-1"></a>check.study3b <span class="ot">=</span> <span class="fu">left_join</span>(long.study3b, supplied.study3b,</span>
+<span id="cb59-26"><a href="#cb59-26" tabindex="-1"></a>check.study3b <span class="ot">=</span> <span class="fu">left_join</span>(long.study3b, clean_scores.study3b,</span>
 <span id="cb59-27"><a href="#cb59-27" tabindex="-1"></a>                       <span class="at">by =</span> <span class="fu">c</span>(<span class="st">&quot;participant&quot;</span>, <span class="st">&quot;outcome&quot;</span>, <span class="st">&quot;vignette&quot;</span>))</span>
 <span id="cb59-28"><a href="#cb59-28" tabindex="-1"></a><span class="fu">stopifnot</span>(<span class="fu">all</span>(<span class="fu">is.finite</span>(check.study3b<span class="sc">$</span>score)),</span>
-<span id="cb59-29"><a href="#cb59-29" tabindex="-1"></a>          <span class="fu">all</span>(<span class="fu">abs</span>(check.study3b<span class="sc">$</span>score <span class="sc">-</span> check.study3b<span class="sc">$</span>supplied) <span class="sc">&lt;</span> <span class="fl">1e-6</span>))</span>
+<span id="cb59-29"><a href="#cb59-29" tabindex="-1"></a>          <span class="fu">all</span>(<span class="fu">abs</span>(check.study3b<span class="sc">$</span>score <span class="sc">-</span> check.study3b<span class="sc">$</span>clean_score) <span class="sc">&lt;</span> <span class="fl">1e-6</span>))</span>
 <span id="cb59-30"><a href="#cb59-30" tabindex="-1"></a></span>
 <span id="cb59-31"><a href="#cb59-31" tabindex="-1"></a>df.study3b <span class="ot">=</span> df.study3b <span class="sc">%&gt;%</span></span>
 <span id="cb59-32"><a href="#cb59-32" tabindex="-1"></a>  <span class="fu">left_join</span>(long.study3b <span class="sc">%&gt;%</span></span>
@@ -3909,17 +3909,17 @@ border-radius: 0px;
 <span id="cb95-3"><a href="#cb95-3" tabindex="-1"></a>               <span class="at">name_repair =</span> <span class="sc">~</span> <span class="fu">make.unique</span>(<span class="fu">str_trim</span>(.x))) <span class="sc">%&gt;%</span></span>
 <span id="cb95-4"><a href="#cb95-4" tabindex="-1"></a>  <span class="fu">slice</span>(<span class="sc">-</span>(<span class="dv">1</span><span class="sc">:</span><span class="dv">2</span>)) <span class="co"># Qualtrics question labels and import identifiers</span></span>
 <span id="cb95-5"><a href="#cb95-5" tabindex="-1"></a></span>
-<span id="cb95-6"><a href="#cb95-6" tabindex="-1"></a>source <span class="ot">=</span> <span class="fu">read_csv</span>(<span class="st">&quot;../../data/supplementary/study1/supplied_cleaned.csv&quot;</span>,</span>
+<span id="cb95-6"><a href="#cb95-6" tabindex="-1"></a>clean <span class="ot">=</span> <span class="fu">read_csv</span>(<span class="st">&quot;../../data/supplementary/study1/clean.csv&quot;</span>,</span>
 <span id="cb95-7"><a href="#cb95-7" tabindex="-1"></a>                  <span class="at">col_types =</span> <span class="fu">cols</span>(<span class="at">.default =</span> <span class="fu">col_character</span>())) <span class="sc">%&gt;%</span></span>
-<span id="cb95-8"><a href="#cb95-8" tabindex="-1"></a>  <span class="fu">slice</span>(<span class="sc">-</span><span class="dv">1</span>) <span class="sc">%&gt;%</span> <span class="co"># Supplied response-code row</span></span>
+<span id="cb95-8"><a href="#cb95-8" tabindex="-1"></a>  <span class="fu">slice</span>(<span class="sc">-</span><span class="dv">1</span>) <span class="sc">%&gt;%</span> <span class="co"># Response-code row</span></span>
 <span id="cb95-9"><a href="#cb95-9" tabindex="-1"></a>  <span class="fu">rename_with</span>(str_trim) <span class="sc">%&gt;%</span></span>
 <span id="cb95-10"><a href="#cb95-10" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="fu">across</span>(<span class="fu">c</span>(Condition, ExclusionReason, Exclusion), as.numeric))</span>
 <span id="cb95-11"><a href="#cb95-11" tabindex="-1"></a></span>
-<span id="cb95-12"><a href="#cb95-12" tabindex="-1"></a>selected <span class="ot">=</span> source <span class="sc">%&gt;%</span> <span class="fu">filter</span>(Exclusion <span class="sc">==</span> <span class="dv">0</span>)</span>
+<span id="cb95-12"><a href="#cb95-12" tabindex="-1"></a>selected <span class="ot">=</span> clean <span class="sc">%&gt;%</span> <span class="fu">filter</span>(Exclusion <span class="sc">==</span> <span class="dv">0</span>)</span>
 <span id="cb95-13"><a href="#cb95-13" tabindex="-1"></a><span class="fu">stopifnot</span>(<span class="sc">!</span><span class="fu">anyDuplicated</span>(raw<span class="sc">$</span>ResponseId), <span class="sc">!</span><span class="fu">anyDuplicated</span>(selected<span class="sc">$</span>ID),</span>
 <span id="cb95-14"><a href="#cb95-14" tabindex="-1"></a>          <span class="fu">all</span>(selected<span class="sc">$</span>ID <span class="sc">%in%</span> raw<span class="sc">$</span>ResponseId))</span>
 <span id="cb95-15"><a href="#cb95-15" tabindex="-1"></a></span>
-<span id="cb95-16"><a href="#cb95-16" tabindex="-1"></a><span class="co"># Join in the supplied participant order to preserve the bootstrap draws.</span></span>
+<span id="cb95-16"><a href="#cb95-16" tabindex="-1"></a><span class="co"># Keep participants in clean-file order to preserve the bootstrap draws.</span></span>
 <span id="cb95-17"><a href="#cb95-17" tabindex="-1"></a>raw <span class="ot">=</span> selected <span class="sc">%&gt;%</span> <span class="fu">select</span>(<span class="at">participant =</span> ID) <span class="sc">%&gt;%</span></span>
 <span id="cb95-18"><a href="#cb95-18" tabindex="-1"></a>  <span class="fu">left_join</span>(raw, <span class="at">by =</span> <span class="fu">c</span>(<span class="st">&quot;participant&quot;</span> <span class="ot">=</span> <span class="st">&quot;ResponseId&quot;</span>))</span>
 <span id="cb95-19"><a href="#cb95-19" tabindex="-1"></a>df <span class="ot">=</span> selected <span class="sc">%&gt;%</span></span>
@@ -4034,18 +4034,18 @@ border-radius: 0px;
 <span id="cb95-128"><a href="#cb95-128" tabindex="-1"></a>  <span class="fu">group_by</span>(participant, measure, vignette) <span class="sc">%&gt;%</span></span>
 <span id="cb95-129"><a href="#cb95-129" tabindex="-1"></a>  <span class="fu">summarise</span>(<span class="at">score =</span> <span class="fu">mean</span>(value, <span class="at">na.rm =</span> <span class="cn">TRUE</span>), <span class="at">.groups =</span> <span class="st">&quot;drop&quot;</span>)</span>
 <span id="cb95-130"><a href="#cb95-130" tabindex="-1"></a></span>
-<span id="cb95-131"><a href="#cb95-131" tabindex="-1"></a>supplied_scores <span class="ot">=</span> selected <span class="sc">%&gt;%</span></span>
+<span id="cb95-131"><a href="#cb95-131" tabindex="-1"></a>clean_scores <span class="ot">=</span> selected <span class="sc">%&gt;%</span></span>
 <span id="cb95-132"><a href="#cb95-132" tabindex="-1"></a>  <span class="fu">select</span>(<span class="at">participant =</span> ID, <span class="fu">matches</span>(<span class="st">&quot;V[123]Avg$&quot;</span>)) <span class="sc">%&gt;%</span></span>
 <span id="cb95-133"><a href="#cb95-133" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="fu">across</span>(<span class="sc">-</span>participant, as.numeric)) <span class="sc">%&gt;%</span></span>
 <span id="cb95-134"><a href="#cb95-134" tabindex="-1"></a>  <span class="fu">pivot_longer</span>(<span class="sc">-</span>participant, <span class="at">names_to =</span> <span class="fu">c</span>(<span class="st">&quot;measure&quot;</span>, <span class="st">&quot;vignette&quot;</span>),</span>
-<span id="cb95-135"><a href="#cb95-135" tabindex="-1"></a>               <span class="at">names_pattern =</span> <span class="st">&quot;(.*)V([123])Avg&quot;</span>, <span class="at">values_to =</span> <span class="st">&quot;supplied&quot;</span>)</span>
+<span id="cb95-135"><a href="#cb95-135" tabindex="-1"></a>               <span class="at">names_pattern =</span> <span class="st">&quot;(.*)V([123])Avg&quot;</span>, <span class="at">values_to =</span> <span class="st">&quot;clean_score&quot;</span>)</span>
 <span id="cb95-136"><a href="#cb95-136" tabindex="-1"></a></span>
 <span id="cb95-137"><a href="#cb95-137" tabindex="-1"></a>score_checks <span class="ot">=</span> story_scores <span class="sc">%&gt;%</span></span>
-<span id="cb95-138"><a href="#cb95-138" tabindex="-1"></a>  <span class="fu">left_join</span>(supplied_scores, <span class="at">by =</span> <span class="fu">c</span>(<span class="st">&quot;participant&quot;</span>, <span class="st">&quot;measure&quot;</span>, <span class="st">&quot;vignette&quot;</span>)) <span class="sc">%&gt;%</span></span>
+<span id="cb95-138"><a href="#cb95-138" tabindex="-1"></a>  <span class="fu">left_join</span>(clean_scores, <span class="at">by =</span> <span class="fu">c</span>(<span class="st">&quot;participant&quot;</span>, <span class="st">&quot;measure&quot;</span>, <span class="st">&quot;vignette&quot;</span>)) <span class="sc">%&gt;%</span></span>
 <span id="cb95-139"><a href="#cb95-139" tabindex="-1"></a>  <span class="fu">group_by</span>(measure, vignette) <span class="sc">%&gt;%</span></span>
-<span id="cb95-140"><a href="#cb95-140" tabindex="-1"></a>  <span class="fu">summarise</span>(<span class="at">maximum_difference_from_supplied =</span> <span class="fu">max</span>(<span class="fu">abs</span>(score <span class="sc">-</span> supplied))) <span class="sc">%&gt;%</span></span>
+<span id="cb95-140"><a href="#cb95-140" tabindex="-1"></a>  <span class="fu">summarise</span>(<span class="at">maximum_score_difference =</span> <span class="fu">max</span>(<span class="fu">abs</span>(score <span class="sc">-</span> clean_score))) <span class="sc">%&gt;%</span></span>
 <span id="cb95-141"><a href="#cb95-141" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">vignette =</span> <span class="fu">as.numeric</span>(vignette))</span>
-<span id="cb95-142"><a href="#cb95-142" tabindex="-1"></a><span class="fu">stopifnot</span>(<span class="fu">all</span>(score_checks<span class="sc">$</span>maximum_difference_from_supplied <span class="sc">&lt;</span> .<span class="dv">001</span>))</span>
+<span id="cb95-142"><a href="#cb95-142" tabindex="-1"></a><span class="fu">stopifnot</span>(<span class="fu">all</span>(score_checks<span class="sc">$</span>maximum_score_difference <span class="sc">&lt;</span> .<span class="dv">001</span>))</span>
 <span id="cb95-143"><a href="#cb95-143" tabindex="-1"></a></span>
 <span id="cb95-144"><a href="#cb95-144" tabindex="-1"></a><span class="co"># Average answered items within each story, then weight stories equally.</span></span>
 <span id="cb95-145"><a href="#cb95-145" tabindex="-1"></a>df <span class="ot">=</span> df <span class="sc">%&gt;%</span></span>
@@ -4066,7 +4066,7 @@ border-radius: 0px;
 <tr class="header">
 <th align="left">measure</th>
 <th align="right">vignette</th>
-<th align="right">maximum_difference_from_supplied</th>
+<th align="right">maximum_score_difference</th>
 </tr>
 </thead>
 <tbody>
@@ -4566,17 +4566,17 @@ border-radius: 0px;
 <span id="cb103-3"><a href="#cb103-3" tabindex="-1"></a>               <span class="at">name_repair =</span> <span class="sc">~</span> <span class="fu">make.unique</span>(<span class="fu">str_trim</span>(.x))) <span class="sc">%&gt;%</span></span>
 <span id="cb103-4"><a href="#cb103-4" tabindex="-1"></a>  <span class="fu">slice</span>(<span class="sc">-</span>(<span class="dv">1</span><span class="sc">:</span><span class="dv">2</span>)) <span class="co"># Qualtrics question labels and import identifiers</span></span>
 <span id="cb103-5"><a href="#cb103-5" tabindex="-1"></a></span>
-<span id="cb103-6"><a href="#cb103-6" tabindex="-1"></a>source <span class="ot">=</span> <span class="fu">read_csv</span>(<span class="st">&quot;../../data/supplementary/study2/supplied_cleaned.csv&quot;</span>,</span>
+<span id="cb103-6"><a href="#cb103-6" tabindex="-1"></a>clean <span class="ot">=</span> <span class="fu">read_csv</span>(<span class="st">&quot;../../data/supplementary/study2/clean.csv&quot;</span>,</span>
 <span id="cb103-7"><a href="#cb103-7" tabindex="-1"></a>                  <span class="at">col_types =</span> <span class="fu">cols</span>(<span class="at">.default =</span> <span class="fu">col_character</span>())) <span class="sc">%&gt;%</span></span>
-<span id="cb103-8"><a href="#cb103-8" tabindex="-1"></a>  <span class="fu">slice</span>(<span class="sc">-</span><span class="dv">1</span>) <span class="sc">%&gt;%</span> <span class="co"># Supplied response-code row</span></span>
+<span id="cb103-8"><a href="#cb103-8" tabindex="-1"></a>  <span class="fu">slice</span>(<span class="sc">-</span><span class="dv">1</span>) <span class="sc">%&gt;%</span> <span class="co"># Response-code row</span></span>
 <span id="cb103-9"><a href="#cb103-9" tabindex="-1"></a>  <span class="fu">rename_with</span>(str_trim) <span class="sc">%&gt;%</span></span>
 <span id="cb103-10"><a href="#cb103-10" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="fu">across</span>(<span class="fu">c</span>(Condition, ExclusionReason, Exclusion), as.numeric))</span>
 <span id="cb103-11"><a href="#cb103-11" tabindex="-1"></a></span>
-<span id="cb103-12"><a href="#cb103-12" tabindex="-1"></a>selected <span class="ot">=</span> source <span class="sc">%&gt;%</span> <span class="fu">filter</span>(Exclusion <span class="sc">==</span> <span class="dv">0</span>)</span>
+<span id="cb103-12"><a href="#cb103-12" tabindex="-1"></a>selected <span class="ot">=</span> clean <span class="sc">%&gt;%</span> <span class="fu">filter</span>(Exclusion <span class="sc">==</span> <span class="dv">0</span>)</span>
 <span id="cb103-13"><a href="#cb103-13" tabindex="-1"></a><span class="fu">stopifnot</span>(<span class="sc">!</span><span class="fu">anyDuplicated</span>(raw<span class="sc">$</span>ResponseId), <span class="sc">!</span><span class="fu">anyDuplicated</span>(selected<span class="sc">$</span>ID),</span>
 <span id="cb103-14"><a href="#cb103-14" tabindex="-1"></a>          <span class="fu">all</span>(selected<span class="sc">$</span>ID <span class="sc">%in%</span> raw<span class="sc">$</span>ResponseId))</span>
 <span id="cb103-15"><a href="#cb103-15" tabindex="-1"></a></span>
-<span id="cb103-16"><a href="#cb103-16" tabindex="-1"></a><span class="co"># Join in the supplied participant order to preserve the bootstrap draws.</span></span>
+<span id="cb103-16"><a href="#cb103-16" tabindex="-1"></a><span class="co"># Keep participants in clean-file order to preserve the bootstrap draws.</span></span>
 <span id="cb103-17"><a href="#cb103-17" tabindex="-1"></a>raw <span class="ot">=</span> selected <span class="sc">%&gt;%</span> <span class="fu">select</span>(<span class="at">participant =</span> ID) <span class="sc">%&gt;%</span></span>
 <span id="cb103-18"><a href="#cb103-18" tabindex="-1"></a>  <span class="fu">left_join</span>(raw, <span class="at">by =</span> <span class="fu">c</span>(<span class="st">&quot;participant&quot;</span> <span class="ot">=</span> <span class="st">&quot;ResponseId&quot;</span>))</span>
 <span id="cb103-19"><a href="#cb103-19" tabindex="-1"></a>df <span class="ot">=</span> selected <span class="sc">%&gt;%</span></span>
@@ -4673,18 +4673,18 @@ border-radius: 0px;
 <span id="cb103-110"><a href="#cb103-110" tabindex="-1"></a>  <span class="fu">group_by</span>(participant, measure, vignette) <span class="sc">%&gt;%</span></span>
 <span id="cb103-111"><a href="#cb103-111" tabindex="-1"></a>  <span class="fu">summarise</span>(<span class="at">score =</span> <span class="fu">mean</span>(value, <span class="at">na.rm =</span> <span class="cn">TRUE</span>), <span class="at">.groups =</span> <span class="st">&quot;drop&quot;</span>)</span>
 <span id="cb103-112"><a href="#cb103-112" tabindex="-1"></a></span>
-<span id="cb103-113"><a href="#cb103-113" tabindex="-1"></a>supplied_scores <span class="ot">=</span> selected <span class="sc">%&gt;%</span></span>
+<span id="cb103-113"><a href="#cb103-113" tabindex="-1"></a>clean_scores <span class="ot">=</span> selected <span class="sc">%&gt;%</span></span>
 <span id="cb103-114"><a href="#cb103-114" tabindex="-1"></a>  <span class="fu">select</span>(<span class="at">participant =</span> ID, <span class="fu">matches</span>(<span class="st">&quot;V[123]Avg$&quot;</span>)) <span class="sc">%&gt;%</span></span>
 <span id="cb103-115"><a href="#cb103-115" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="fu">across</span>(<span class="sc">-</span>participant, as.numeric)) <span class="sc">%&gt;%</span></span>
 <span id="cb103-116"><a href="#cb103-116" tabindex="-1"></a>  <span class="fu">pivot_longer</span>(<span class="sc">-</span>participant, <span class="at">names_to =</span> <span class="fu">c</span>(<span class="st">&quot;measure&quot;</span>, <span class="st">&quot;vignette&quot;</span>),</span>
-<span id="cb103-117"><a href="#cb103-117" tabindex="-1"></a>               <span class="at">names_pattern =</span> <span class="st">&quot;(.*)V([123])Avg&quot;</span>, <span class="at">values_to =</span> <span class="st">&quot;supplied&quot;</span>)</span>
+<span id="cb103-117"><a href="#cb103-117" tabindex="-1"></a>               <span class="at">names_pattern =</span> <span class="st">&quot;(.*)V([123])Avg&quot;</span>, <span class="at">values_to =</span> <span class="st">&quot;clean_score&quot;</span>)</span>
 <span id="cb103-118"><a href="#cb103-118" tabindex="-1"></a></span>
 <span id="cb103-119"><a href="#cb103-119" tabindex="-1"></a>score_checks <span class="ot">=</span> story_scores <span class="sc">%&gt;%</span></span>
-<span id="cb103-120"><a href="#cb103-120" tabindex="-1"></a>  <span class="fu">left_join</span>(supplied_scores, <span class="at">by =</span> <span class="fu">c</span>(<span class="st">&quot;participant&quot;</span>, <span class="st">&quot;measure&quot;</span>, <span class="st">&quot;vignette&quot;</span>)) <span class="sc">%&gt;%</span></span>
+<span id="cb103-120"><a href="#cb103-120" tabindex="-1"></a>  <span class="fu">left_join</span>(clean_scores, <span class="at">by =</span> <span class="fu">c</span>(<span class="st">&quot;participant&quot;</span>, <span class="st">&quot;measure&quot;</span>, <span class="st">&quot;vignette&quot;</span>)) <span class="sc">%&gt;%</span></span>
 <span id="cb103-121"><a href="#cb103-121" tabindex="-1"></a>  <span class="fu">group_by</span>(measure, vignette) <span class="sc">%&gt;%</span></span>
-<span id="cb103-122"><a href="#cb103-122" tabindex="-1"></a>  <span class="fu">summarise</span>(<span class="at">maximum_difference_from_supplied =</span> <span class="fu">max</span>(<span class="fu">abs</span>(score <span class="sc">-</span> supplied))) <span class="sc">%&gt;%</span></span>
+<span id="cb103-122"><a href="#cb103-122" tabindex="-1"></a>  <span class="fu">summarise</span>(<span class="at">maximum_score_difference =</span> <span class="fu">max</span>(<span class="fu">abs</span>(score <span class="sc">-</span> clean_score))) <span class="sc">%&gt;%</span></span>
 <span id="cb103-123"><a href="#cb103-123" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">vignette =</span> <span class="fu">as.numeric</span>(vignette))</span>
-<span id="cb103-124"><a href="#cb103-124" tabindex="-1"></a><span class="fu">stopifnot</span>(<span class="fu">all</span>(score_checks<span class="sc">$</span>maximum_difference_from_supplied <span class="sc">&lt;</span> .<span class="dv">001</span>))</span>
+<span id="cb103-124"><a href="#cb103-124" tabindex="-1"></a><span class="fu">stopifnot</span>(<span class="fu">all</span>(score_checks<span class="sc">$</span>maximum_score_difference <span class="sc">&lt;</span> .<span class="dv">001</span>))</span>
 <span id="cb103-125"><a href="#cb103-125" tabindex="-1"></a></span>
 <span id="cb103-126"><a href="#cb103-126" tabindex="-1"></a><span class="co"># Average answered items within each story, then weight stories equally.</span></span>
 <span id="cb103-127"><a href="#cb103-127" tabindex="-1"></a>df <span class="ot">=</span> df <span class="sc">%&gt;%</span></span>
@@ -4705,7 +4705,7 @@ border-radius: 0px;
 <tr class="header">
 <th align="left">measure</th>
 <th align="right">vignette</th>
-<th align="right">maximum_difference_from_supplied</th>
+<th align="right">maximum_score_difference</th>
 </tr>
 </thead>
 <tbody>
@@ -5017,7 +5017,7 @@ border-radius: 0px;
 </div>
 <div id="registered-attention-check-exclusions" class="section level4" number="7.2.2.4">
 <h4><span class="header-section-number">7.2.2.4</span> Registered attention-check exclusions</h4>
-<div class="sourceCode" id="cb109"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb109-1"><a href="#cb109-1" tabindex="-1"></a><span class="co"># The supplied sample retains 27 failures; apply the registered second attention check.</span></span>
+<div class="sourceCode" id="cb109"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb109-1"><a href="#cb109-1" tabindex="-1"></a><span class="co"># The clean data retain 27 participants who failed the second check; apply the registered second attention check.</span></span>
 <span id="cb109-2"><a href="#cb109-2" tabindex="-1"></a>strict <span class="ot">=</span> df[<span class="fu">as.numeric</span>(selected<span class="sc">$</span>DifferentCheck) <span class="sc">==</span> <span class="dv">2</span>, ]</span>
 <span id="cb109-3"><a href="#cb109-3" tabindex="-1"></a>strict<span class="sc">$</span>participant <span class="ot">=</span> <span class="fu">droplevels</span>(strict<span class="sc">$</span>participant)</span>
 <span id="cb109-4"><a href="#cb109-4" tabindex="-1"></a><span class="fu">stopifnot</span>(<span class="fu">nrow</span>(strict) <span class="sc">==</span> <span class="dv">232</span>)</span>
@@ -5493,17 +5493,17 @@ border-radius: 0px;
 <span id="cb116-3"><a href="#cb116-3" tabindex="-1"></a>               <span class="at">name_repair =</span> <span class="sc">~</span> <span class="fu">make.unique</span>(<span class="fu">str_trim</span>(.x))) <span class="sc">%&gt;%</span></span>
 <span id="cb116-4"><a href="#cb116-4" tabindex="-1"></a>  <span class="fu">slice</span>(<span class="sc">-</span>(<span class="dv">1</span><span class="sc">:</span><span class="dv">2</span>)) <span class="co"># Qualtrics question labels and import identifiers</span></span>
 <span id="cb116-5"><a href="#cb116-5" tabindex="-1"></a></span>
-<span id="cb116-6"><a href="#cb116-6" tabindex="-1"></a>source <span class="ot">=</span> <span class="fu">read_csv</span>(<span class="st">&quot;../../data/supplementary/study3/supplied_cleaned.csv&quot;</span>,</span>
+<span id="cb116-6"><a href="#cb116-6" tabindex="-1"></a>clean <span class="ot">=</span> <span class="fu">read_csv</span>(<span class="st">&quot;../../data/supplementary/study3/clean.csv&quot;</span>,</span>
 <span id="cb116-7"><a href="#cb116-7" tabindex="-1"></a>                  <span class="at">col_types =</span> <span class="fu">cols</span>(<span class="at">.default =</span> <span class="fu">col_character</span>())) <span class="sc">%&gt;%</span></span>
-<span id="cb116-8"><a href="#cb116-8" tabindex="-1"></a>  <span class="fu">slice</span>(<span class="sc">-</span><span class="dv">1</span>) <span class="sc">%&gt;%</span> <span class="co"># Supplied response-code row</span></span>
+<span id="cb116-8"><a href="#cb116-8" tabindex="-1"></a>  <span class="fu">slice</span>(<span class="sc">-</span><span class="dv">1</span>) <span class="sc">%&gt;%</span> <span class="co"># Response-code row</span></span>
 <span id="cb116-9"><a href="#cb116-9" tabindex="-1"></a>  <span class="fu">rename_with</span>(str_trim) <span class="sc">%&gt;%</span></span>
 <span id="cb116-10"><a href="#cb116-10" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="fu">across</span>(<span class="fu">c</span>(Condition, ExclusionReason, Exclusion), as.numeric))</span>
 <span id="cb116-11"><a href="#cb116-11" tabindex="-1"></a></span>
-<span id="cb116-12"><a href="#cb116-12" tabindex="-1"></a>selected <span class="ot">=</span> source <span class="sc">%&gt;%</span> <span class="fu">filter</span>(Exclusion <span class="sc">==</span> <span class="dv">0</span>)</span>
+<span id="cb116-12"><a href="#cb116-12" tabindex="-1"></a>selected <span class="ot">=</span> clean <span class="sc">%&gt;%</span> <span class="fu">filter</span>(Exclusion <span class="sc">==</span> <span class="dv">0</span>)</span>
 <span id="cb116-13"><a href="#cb116-13" tabindex="-1"></a><span class="fu">stopifnot</span>(<span class="sc">!</span><span class="fu">anyDuplicated</span>(raw<span class="sc">$</span>ResponseId), <span class="sc">!</span><span class="fu">anyDuplicated</span>(selected<span class="sc">$</span>ID),</span>
 <span id="cb116-14"><a href="#cb116-14" tabindex="-1"></a>          <span class="fu">all</span>(selected<span class="sc">$</span>ID <span class="sc">%in%</span> raw<span class="sc">$</span>ResponseId))</span>
 <span id="cb116-15"><a href="#cb116-15" tabindex="-1"></a></span>
-<span id="cb116-16"><a href="#cb116-16" tabindex="-1"></a><span class="co"># Join in the supplied participant order to preserve the bootstrap draws.</span></span>
+<span id="cb116-16"><a href="#cb116-16" tabindex="-1"></a><span class="co"># Keep participants in clean-file order to preserve the bootstrap draws.</span></span>
 <span id="cb116-17"><a href="#cb116-17" tabindex="-1"></a>raw <span class="ot">=</span> selected <span class="sc">%&gt;%</span> <span class="fu">select</span>(<span class="at">participant =</span> ID) <span class="sc">%&gt;%</span></span>
 <span id="cb116-18"><a href="#cb116-18" tabindex="-1"></a>  <span class="fu">left_join</span>(raw, <span class="at">by =</span> <span class="fu">c</span>(<span class="st">&quot;participant&quot;</span> <span class="ot">=</span> <span class="st">&quot;ResponseId&quot;</span>))</span>
 <span id="cb116-19"><a href="#cb116-19" tabindex="-1"></a>df <span class="ot">=</span> selected <span class="sc">%&gt;%</span></span>
@@ -5600,18 +5600,18 @@ border-radius: 0px;
 <span id="cb116-110"><a href="#cb116-110" tabindex="-1"></a>  <span class="fu">group_by</span>(participant, measure, vignette) <span class="sc">%&gt;%</span></span>
 <span id="cb116-111"><a href="#cb116-111" tabindex="-1"></a>  <span class="fu">summarise</span>(<span class="at">score =</span> <span class="fu">mean</span>(value, <span class="at">na.rm =</span> <span class="cn">TRUE</span>), <span class="at">.groups =</span> <span class="st">&quot;drop&quot;</span>)</span>
 <span id="cb116-112"><a href="#cb116-112" tabindex="-1"></a></span>
-<span id="cb116-113"><a href="#cb116-113" tabindex="-1"></a>supplied_scores <span class="ot">=</span> selected <span class="sc">%&gt;%</span></span>
+<span id="cb116-113"><a href="#cb116-113" tabindex="-1"></a>clean_scores <span class="ot">=</span> selected <span class="sc">%&gt;%</span></span>
 <span id="cb116-114"><a href="#cb116-114" tabindex="-1"></a>  <span class="fu">select</span>(<span class="at">participant =</span> ID, <span class="fu">matches</span>(<span class="st">&quot;V[123]Avg$&quot;</span>)) <span class="sc">%&gt;%</span></span>
 <span id="cb116-115"><a href="#cb116-115" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="fu">across</span>(<span class="sc">-</span>participant, as.numeric)) <span class="sc">%&gt;%</span></span>
 <span id="cb116-116"><a href="#cb116-116" tabindex="-1"></a>  <span class="fu">pivot_longer</span>(<span class="sc">-</span>participant, <span class="at">names_to =</span> <span class="fu">c</span>(<span class="st">&quot;measure&quot;</span>, <span class="st">&quot;vignette&quot;</span>),</span>
-<span id="cb116-117"><a href="#cb116-117" tabindex="-1"></a>               <span class="at">names_pattern =</span> <span class="st">&quot;(.*)V([123])Avg&quot;</span>, <span class="at">values_to =</span> <span class="st">&quot;supplied&quot;</span>)</span>
+<span id="cb116-117"><a href="#cb116-117" tabindex="-1"></a>               <span class="at">names_pattern =</span> <span class="st">&quot;(.*)V([123])Avg&quot;</span>, <span class="at">values_to =</span> <span class="st">&quot;clean_score&quot;</span>)</span>
 <span id="cb116-118"><a href="#cb116-118" tabindex="-1"></a></span>
 <span id="cb116-119"><a href="#cb116-119" tabindex="-1"></a>score_checks <span class="ot">=</span> story_scores <span class="sc">%&gt;%</span></span>
-<span id="cb116-120"><a href="#cb116-120" tabindex="-1"></a>  <span class="fu">left_join</span>(supplied_scores, <span class="at">by =</span> <span class="fu">c</span>(<span class="st">&quot;participant&quot;</span>, <span class="st">&quot;measure&quot;</span>, <span class="st">&quot;vignette&quot;</span>)) <span class="sc">%&gt;%</span></span>
+<span id="cb116-120"><a href="#cb116-120" tabindex="-1"></a>  <span class="fu">left_join</span>(clean_scores, <span class="at">by =</span> <span class="fu">c</span>(<span class="st">&quot;participant&quot;</span>, <span class="st">&quot;measure&quot;</span>, <span class="st">&quot;vignette&quot;</span>)) <span class="sc">%&gt;%</span></span>
 <span id="cb116-121"><a href="#cb116-121" tabindex="-1"></a>  <span class="fu">group_by</span>(measure, vignette) <span class="sc">%&gt;%</span></span>
-<span id="cb116-122"><a href="#cb116-122" tabindex="-1"></a>  <span class="fu">summarise</span>(<span class="at">maximum_difference_from_supplied =</span> <span class="fu">max</span>(<span class="fu">abs</span>(score <span class="sc">-</span> supplied))) <span class="sc">%&gt;%</span></span>
+<span id="cb116-122"><a href="#cb116-122" tabindex="-1"></a>  <span class="fu">summarise</span>(<span class="at">maximum_score_difference =</span> <span class="fu">max</span>(<span class="fu">abs</span>(score <span class="sc">-</span> clean_score))) <span class="sc">%&gt;%</span></span>
 <span id="cb116-123"><a href="#cb116-123" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">vignette =</span> <span class="fu">as.numeric</span>(vignette))</span>
-<span id="cb116-124"><a href="#cb116-124" tabindex="-1"></a><span class="fu">stopifnot</span>(<span class="fu">all</span>(score_checks<span class="sc">$</span>maximum_difference_from_supplied <span class="sc">&lt;</span> .<span class="dv">001</span>))</span>
+<span id="cb116-124"><a href="#cb116-124" tabindex="-1"></a><span class="fu">stopifnot</span>(<span class="fu">all</span>(score_checks<span class="sc">$</span>maximum_score_difference <span class="sc">&lt;</span> .<span class="dv">001</span>))</span>
 <span id="cb116-125"><a href="#cb116-125" tabindex="-1"></a></span>
 <span id="cb116-126"><a href="#cb116-126" tabindex="-1"></a><span class="co"># Average answered items within each story, then weight stories equally.</span></span>
 <span id="cb116-127"><a href="#cb116-127" tabindex="-1"></a>df <span class="ot">=</span> df <span class="sc">%&gt;%</span></span>
@@ -5632,7 +5632,7 @@ border-radius: 0px;
 <tr class="header">
 <th align="left">measure</th>
 <th align="right">vignette</th>
-<th align="right">maximum_difference_from_supplied</th>
+<th align="right">maximum_score_difference</th>
 </tr>
 </thead>
 <tbody>
@@ -6334,17 +6334,17 @@ border-radius: 0px;
 <span id="cb128-3"><a href="#cb128-3" tabindex="-1"></a>               <span class="at">name_repair =</span> <span class="sc">~</span> <span class="fu">make.unique</span>(<span class="fu">str_trim</span>(.x))) <span class="sc">%&gt;%</span></span>
 <span id="cb128-4"><a href="#cb128-4" tabindex="-1"></a>  <span class="fu">slice</span>(<span class="sc">-</span>(<span class="dv">1</span><span class="sc">:</span><span class="dv">2</span>)) <span class="co"># Qualtrics question labels and import identifiers</span></span>
 <span id="cb128-5"><a href="#cb128-5" tabindex="-1"></a></span>
-<span id="cb128-6"><a href="#cb128-6" tabindex="-1"></a>source <span class="ot">=</span> <span class="fu">read_csv</span>(<span class="st">&quot;../../data/supplementary/study4/supplied_cleaned.csv&quot;</span>,</span>
+<span id="cb128-6"><a href="#cb128-6" tabindex="-1"></a>clean <span class="ot">=</span> <span class="fu">read_csv</span>(<span class="st">&quot;../../data/supplementary/study4/clean.csv&quot;</span>,</span>
 <span id="cb128-7"><a href="#cb128-7" tabindex="-1"></a>                  <span class="at">col_types =</span> <span class="fu">cols</span>(<span class="at">.default =</span> <span class="fu">col_character</span>())) <span class="sc">%&gt;%</span></span>
-<span id="cb128-8"><a href="#cb128-8" tabindex="-1"></a>  <span class="fu">slice</span>(<span class="sc">-</span><span class="dv">1</span>) <span class="sc">%&gt;%</span> <span class="co"># Supplied response-code row</span></span>
+<span id="cb128-8"><a href="#cb128-8" tabindex="-1"></a>  <span class="fu">slice</span>(<span class="sc">-</span><span class="dv">1</span>) <span class="sc">%&gt;%</span> <span class="co"># Response-code row</span></span>
 <span id="cb128-9"><a href="#cb128-9" tabindex="-1"></a>  <span class="fu">rename_with</span>(str_trim) <span class="sc">%&gt;%</span></span>
 <span id="cb128-10"><a href="#cb128-10" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="fu">across</span>(<span class="fu">c</span>(Condition, ExclusionReason, Exclusion), as.numeric))</span>
 <span id="cb128-11"><a href="#cb128-11" tabindex="-1"></a></span>
-<span id="cb128-12"><a href="#cb128-12" tabindex="-1"></a>selected <span class="ot">=</span> source <span class="sc">%&gt;%</span> <span class="fu">filter</span>(Exclusion <span class="sc">==</span> <span class="dv">0</span>)</span>
+<span id="cb128-12"><a href="#cb128-12" tabindex="-1"></a>selected <span class="ot">=</span> clean <span class="sc">%&gt;%</span> <span class="fu">filter</span>(Exclusion <span class="sc">==</span> <span class="dv">0</span>)</span>
 <span id="cb128-13"><a href="#cb128-13" tabindex="-1"></a><span class="fu">stopifnot</span>(<span class="sc">!</span><span class="fu">anyDuplicated</span>(raw<span class="sc">$</span>ResponseId), <span class="sc">!</span><span class="fu">anyDuplicated</span>(selected<span class="sc">$</span>ID),</span>
 <span id="cb128-14"><a href="#cb128-14" tabindex="-1"></a>          <span class="fu">all</span>(selected<span class="sc">$</span>ID <span class="sc">%in%</span> raw<span class="sc">$</span>ResponseId))</span>
 <span id="cb128-15"><a href="#cb128-15" tabindex="-1"></a></span>
-<span id="cb128-16"><a href="#cb128-16" tabindex="-1"></a><span class="co"># Join in the supplied participant order to preserve the bootstrap draws.</span></span>
+<span id="cb128-16"><a href="#cb128-16" tabindex="-1"></a><span class="co"># Keep participants in clean-file order to preserve the bootstrap draws.</span></span>
 <span id="cb128-17"><a href="#cb128-17" tabindex="-1"></a>raw <span class="ot">=</span> selected <span class="sc">%&gt;%</span> <span class="fu">select</span>(<span class="at">participant =</span> ID) <span class="sc">%&gt;%</span></span>
 <span id="cb128-18"><a href="#cb128-18" tabindex="-1"></a>  <span class="fu">left_join</span>(raw, <span class="at">by =</span> <span class="fu">c</span>(<span class="st">&quot;participant&quot;</span> <span class="ot">=</span> <span class="st">&quot;ResponseId&quot;</span>))</span>
 <span id="cb128-19"><a href="#cb128-19" tabindex="-1"></a>df <span class="ot">=</span> selected <span class="sc">%&gt;%</span></span>
@@ -6441,18 +6441,18 @@ border-radius: 0px;
 <span id="cb128-110"><a href="#cb128-110" tabindex="-1"></a>  <span class="fu">group_by</span>(participant, measure, vignette) <span class="sc">%&gt;%</span></span>
 <span id="cb128-111"><a href="#cb128-111" tabindex="-1"></a>  <span class="fu">summarise</span>(<span class="at">score =</span> <span class="fu">mean</span>(value, <span class="at">na.rm =</span> <span class="cn">TRUE</span>), <span class="at">.groups =</span> <span class="st">&quot;drop&quot;</span>)</span>
 <span id="cb128-112"><a href="#cb128-112" tabindex="-1"></a></span>
-<span id="cb128-113"><a href="#cb128-113" tabindex="-1"></a>supplied_scores <span class="ot">=</span> selected <span class="sc">%&gt;%</span></span>
+<span id="cb128-113"><a href="#cb128-113" tabindex="-1"></a>clean_scores <span class="ot">=</span> selected <span class="sc">%&gt;%</span></span>
 <span id="cb128-114"><a href="#cb128-114" tabindex="-1"></a>  <span class="fu">select</span>(<span class="at">participant =</span> ID, <span class="fu">matches</span>(<span class="st">&quot;V[123]Avg$&quot;</span>)) <span class="sc">%&gt;%</span></span>
 <span id="cb128-115"><a href="#cb128-115" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="fu">across</span>(<span class="sc">-</span>participant, as.numeric)) <span class="sc">%&gt;%</span></span>
 <span id="cb128-116"><a href="#cb128-116" tabindex="-1"></a>  <span class="fu">pivot_longer</span>(<span class="sc">-</span>participant, <span class="at">names_to =</span> <span class="fu">c</span>(<span class="st">&quot;measure&quot;</span>, <span class="st">&quot;vignette&quot;</span>),</span>
-<span id="cb128-117"><a href="#cb128-117" tabindex="-1"></a>               <span class="at">names_pattern =</span> <span class="st">&quot;(.*)V([123])Avg&quot;</span>, <span class="at">values_to =</span> <span class="st">&quot;supplied&quot;</span>)</span>
+<span id="cb128-117"><a href="#cb128-117" tabindex="-1"></a>               <span class="at">names_pattern =</span> <span class="st">&quot;(.*)V([123])Avg&quot;</span>, <span class="at">values_to =</span> <span class="st">&quot;clean_score&quot;</span>)</span>
 <span id="cb128-118"><a href="#cb128-118" tabindex="-1"></a></span>
 <span id="cb128-119"><a href="#cb128-119" tabindex="-1"></a>score_checks <span class="ot">=</span> story_scores <span class="sc">%&gt;%</span></span>
-<span id="cb128-120"><a href="#cb128-120" tabindex="-1"></a>  <span class="fu">left_join</span>(supplied_scores, <span class="at">by =</span> <span class="fu">c</span>(<span class="st">&quot;participant&quot;</span>, <span class="st">&quot;measure&quot;</span>, <span class="st">&quot;vignette&quot;</span>)) <span class="sc">%&gt;%</span></span>
+<span id="cb128-120"><a href="#cb128-120" tabindex="-1"></a>  <span class="fu">left_join</span>(clean_scores, <span class="at">by =</span> <span class="fu">c</span>(<span class="st">&quot;participant&quot;</span>, <span class="st">&quot;measure&quot;</span>, <span class="st">&quot;vignette&quot;</span>)) <span class="sc">%&gt;%</span></span>
 <span id="cb128-121"><a href="#cb128-121" tabindex="-1"></a>  <span class="fu">group_by</span>(measure, vignette) <span class="sc">%&gt;%</span></span>
-<span id="cb128-122"><a href="#cb128-122" tabindex="-1"></a>  <span class="fu">summarise</span>(<span class="at">maximum_difference_from_supplied =</span> <span class="fu">max</span>(<span class="fu">abs</span>(score <span class="sc">-</span> supplied))) <span class="sc">%&gt;%</span></span>
+<span id="cb128-122"><a href="#cb128-122" tabindex="-1"></a>  <span class="fu">summarise</span>(<span class="at">maximum_score_difference =</span> <span class="fu">max</span>(<span class="fu">abs</span>(score <span class="sc">-</span> clean_score))) <span class="sc">%&gt;%</span></span>
 <span id="cb128-123"><a href="#cb128-123" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">vignette =</span> <span class="fu">as.numeric</span>(vignette))</span>
-<span id="cb128-124"><a href="#cb128-124" tabindex="-1"></a><span class="fu">stopifnot</span>(<span class="fu">all</span>(score_checks<span class="sc">$</span>maximum_difference_from_supplied <span class="sc">&lt;</span> .<span class="dv">001</span>))</span>
+<span id="cb128-124"><a href="#cb128-124" tabindex="-1"></a><span class="fu">stopifnot</span>(<span class="fu">all</span>(score_checks<span class="sc">$</span>maximum_score_difference <span class="sc">&lt;</span> .<span class="dv">001</span>))</span>
 <span id="cb128-125"><a href="#cb128-125" tabindex="-1"></a></span>
 <span id="cb128-126"><a href="#cb128-126" tabindex="-1"></a><span class="co"># Average answered items within each story, then weight stories equally.</span></span>
 <span id="cb128-127"><a href="#cb128-127" tabindex="-1"></a>df <span class="ot">=</span> df <span class="sc">%&gt;%</span></span>
@@ -6473,7 +6473,7 @@ border-radius: 0px;
 <tr class="header">
 <th align="left">measure</th>
 <th align="right">vignette</th>
-<th align="right">maximum_difference_from_supplied</th>
+<th align="right">maximum_score_difference</th>
 </tr>
 </thead>
 <tbody>

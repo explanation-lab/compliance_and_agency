@@ -184,13 +184,14 @@ plot.study1 = ggplot(plot.data.study1, aes(condition, score, color = condition))
   geom_errorbar(data = plot.means.study1,
                 aes(y = mean, ymin = lower, ymax = upper),
                 width = .10, linewidth = .8, color = "black") +
-  geom_point(data = plot.means.study1, aes(y = mean),
-             shape = 21, fill = "white", color = "black", size = 4, stroke = 1) +
+  geom_point(data = plot.means.study1, aes(y = mean, fill = condition),
+             shape = 21, color = "black", size = 4, stroke = 1) +
   geom_text(data = plot.counts.study1,
             aes(y = -.80, label = paste0("n=", n)),
             color = "#333333", size = 4.3) +
   facet_wrap(~ outcome, nrow = 1) +
   scale_color_manual(values = condition_colors, guide = "none") +
+  scale_fill_manual(values = condition_colors, guide = "none") +
   scale_y_continuous(breaks = 0:5) +
   coord_cartesian(ylim = c(0, 5), clip = "off") +
   labs(x = NULL, y = "Number of sabotage\nactions selected\n(average per scenario)") +
@@ -371,13 +372,14 @@ plot.study2 = ggplot(plot.data.study2, aes(condition, score, color = condition))
   geom_errorbar(data = plot.means.study2,
                 aes(y = mean, ymin = lower, ymax = upper),
                 width = .10, linewidth = .8, color = "black") +
-  geom_point(data = plot.means.study2, aes(y = mean),
-             shape = 21, fill = "white", color = "black", size = 4, stroke = 1) +
+  geom_point(data = plot.means.study2, aes(y = mean, fill = condition),
+             shape = 21, color = "black", size = 4, stroke = 1) +
   geom_text(data = plot.counts.study2,
             aes(y = .35, label = paste0("n=", n)),
             color = "#333333", size = 4.3) +
   facet_wrap(~ outcome, nrow = 1) +
   scale_color_manual(values = condition_colors, guide = "none") +
+  scale_fill_manual(values = condition_colors, guide = "none") +
   scale_y_continuous(breaks = 1:5) +
   coord_cartesian(ylim = c(1, 5), clip = "off") +
   labs(x = NULL, y = "Reported willingness\nto perform the behavior\n(1 = low; 5 = high)") +
@@ -604,13 +606,14 @@ plot.study3a = ggplot(plot.data.study3a, aes(condition, score, color = condition
   geom_errorbar(data = plot.means.study3a,
                 aes(y = mean, ymin = lower, ymax = upper),
                 width = .10, linewidth = .8, color = "black") +
-  geom_point(data = plot.means.study3a, aes(y = mean),
-             shape = 21, fill = "white", color = "black", size = 4, stroke = 1) +
+  geom_point(data = plot.means.study3a, aes(y = mean, fill = condition),
+             shape = 21, color = "black", size = 4, stroke = 1) +
   geom_text(data = plot.counts.study3a,
             aes(y = .35, label = paste0("n=", n)),
             color = "#333333", size = 4.3) +
   facet_wrap(~ outcome, nrow = 1) +
   scale_color_manual(values = condition_colors, guide = "none") +
+  scale_fill_manual(values = condition_colors, guide = "none") +
   scale_y_continuous(breaks = 1:5) +
   coord_cartesian(ylim = c(1, 5), clip = "off") +
   labs(x = NULL, y = "Reported willingness\nto perform the behavior\n(1 = low; 5 = high)") +
@@ -838,13 +841,14 @@ plot.study3b = ggplot(plot.data.study3b, aes(condition, score, color = condition
   geom_errorbar(data = plot.means.study3b,
                 aes(y = mean, ymin = lower, ymax = upper),
                 width = .10, linewidth = .8, color = "black") +
-  geom_point(data = plot.means.study3b, aes(y = mean),
-             shape = 21, fill = "white", color = "black", size = 4, stroke = 1) +
+  geom_point(data = plot.means.study3b, aes(y = mean, fill = condition),
+             shape = 21, color = "black", size = 4, stroke = 1) +
   geom_text(data = plot.counts.study3b,
             aes(y = .35, label = paste0("n=", n)),
             color = "#333333", size = 4.3) +
   facet_wrap(~ outcome, nrow = 1) +
   scale_color_manual(values = condition_colors, guide = "none") +
+  scale_fill_manual(values = condition_colors, guide = "none") +
   scale_y_continuous(breaks = 1:5) +
   coord_cartesian(ylim = c(1, 5), clip = "off") +
   labs(x = NULL, y = "Reported willingness\nto perform the behavior\n(1 = low; 5 = high)") +
@@ -1388,13 +1392,14 @@ plot.supplementary1 = ggplot(plot_data, aes(condition, score, color = condition)
              alpha = .18, size = 1.5) +
   geom_errorbar(data = plot_summary, aes(y = mean, ymin = lower, ymax = upper),
                 width = .10, color = "black", linewidth = .8) +
-  geom_point(data = plot_summary, aes(y = mean), shape = 21,
-             fill = "white", color = "black", size = 4, stroke = 1) +
+  geom_point(data = plot_summary, aes(y = mean, fill = condition), shape = 21,
+             color = "black", size = 4, stroke = 1) +
   geom_text(data = plot_summary,
             aes(y = .35, label = paste0("n=", n)),
             color = "#333333", size = 4.3) +
   facet_wrap(~ outcome, nrow = 1) +
   scale_color_manual(values = condition_colors, guide = "none") +
+  scale_fill_manual(values = condition_colors, guide = "none") +
   scale_y_continuous(breaks = 1:5) +
   coord_cartesian(ylim = c(1, 5), clip = "off") +
   labs(x = NULL, y = "Reported willingness\nto perform the behavior\n(1 = low; 5 = high)") +
@@ -1750,13 +1755,14 @@ plot.supplementary2 = ggplot(plot_data, aes(condition, score, color = condition)
              alpha = .18, size = 1.5) +
   geom_errorbar(data = plot_summary, aes(y = mean, ymin = lower, ymax = upper),
                 width = .10, color = "black", linewidth = .8) +
-  geom_point(data = plot_summary, aes(y = mean), shape = 21,
-             fill = "white", color = "black", size = 4, stroke = 1) +
+  geom_point(data = plot_summary, aes(y = mean, fill = condition), shape = 21,
+             color = "black", size = 4, stroke = 1) +
   geom_text(data = plot_summary,
             aes(y = .35, label = paste0("n=", n)),
             color = "#333333", size = 4.3) +
   facet_wrap(~ outcome, nrow = 1) +
   scale_color_manual(values = condition_colors, guide = "none") +
+  scale_fill_manual(values = condition_colors, guide = "none") +
   scale_y_continuous(breaks = 1:5) +
   coord_cartesian(ylim = c(1, 5), clip = "off") +
   labs(x = NULL, y = "Reported willingness\nto perform the behavior\n(1 = low; 5 = high)") +
@@ -2051,13 +2057,14 @@ plot.supplementary3 = ggplot(plot_data, aes(condition, score, color = condition)
              alpha = .18, size = 1.5) +
   geom_errorbar(data = plot_summary, aes(y = mean, ymin = lower, ymax = upper),
                 width = .10, color = "black", linewidth = .8) +
-  geom_point(data = plot_summary, aes(y = mean), shape = 21,
-             fill = "white", color = "black", size = 4, stroke = 1) +
+  geom_point(data = plot_summary, aes(y = mean, fill = condition), shape = 21,
+             color = "black", size = 4, stroke = 1) +
   geom_text(data = plot_summary,
             aes(y = .35, label = paste0("n=", n)),
             color = "#333333", size = 4.3) +
   facet_wrap(~ outcome, nrow = 1) +
   scale_color_manual(values = condition_colors, guide = "none") +
+  scale_fill_manual(values = condition_colors, guide = "none") +
   scale_y_continuous(breaks = 1:5) +
   coord_cartesian(ylim = c(1, 5), clip = "off") +
   labs(x = NULL, y = "Reported willingness\nto perform the behavior\n(1 = low; 5 = high)") +
@@ -2341,13 +2348,14 @@ plot.supplementary4 = ggplot(plot_data, aes(condition, score, color = condition)
              alpha = .18, size = 1.5) +
   geom_errorbar(data = plot_summary, aes(y = mean, ymin = lower, ymax = upper),
                 width = .10, color = "black", linewidth = .8) +
-  geom_point(data = plot_summary, aes(y = mean), shape = 21,
-             fill = "white", color = "black", size = 4, stroke = 1) +
+  geom_point(data = plot_summary, aes(y = mean, fill = condition), shape = 21,
+             color = "black", size = 4, stroke = 1) +
   geom_text(data = plot_summary,
             aes(y = .35, label = paste0("n=", n)),
             color = "#333333", size = 4.3) +
   facet_wrap(~ outcome, nrow = 1) +
   scale_color_manual(values = condition_colors, guide = "none") +
+  scale_fill_manual(values = condition_colors, guide = "none") +
   scale_y_continuous(breaks = 1:5) +
   coord_cartesian(ylim = c(1, 5), clip = "off") +
   labs(x = NULL, y = "Reported willingness\nto perform the behavior\n(1 = low; 5 = high)") +

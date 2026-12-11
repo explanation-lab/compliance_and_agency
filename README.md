@@ -1,16 +1,16 @@
-# Conflicting values in individuals and organizations
+# Mitigating Service Sabotage: Conflicting Values in Individuals and Organizations
 
-This repository contains the data, analyses and figures for the paper "Conflicting values in individuals and organizations: Moral motives that promote and prevent retaliation against aggressive customers" by Sarah G. Milliron, John M. Doris, Kristin Smith-Crowe and Laura Niemi.
+Data, analyses, figures, and study materials for the paper.
 
 **Contents:**
 
-- [Introduction](#introduction)
+- [Abstract](#abstract)
 - [Repository structure](#repository-structure)
 - [Preregistrations](#preregistrations)
 
-## Introduction
+## Abstract
 
-Across four main studies and four supplementary studies, we examine how organizational policies emphasizing personal values or company expectations shape responses to aggressive customers. We also examine deservingness and obligation to the employer as possible explanations for these responses.
+This research investigates the role of organizational norms in employees’ retributive actions against rude and aggressive customers—an outcome that violates service norms but aligns with commonly held moral intuitions. Across four studies (N = 959), participants decided how to respond to confrontational customers under a policy that encouraged them to follow their personal values (agency) or asked them to set those values aside or follow the company mission (compliance). Participants in the agency condition reported greater willingness to engage in service sabotage—actions that undermine customer service, such as deliberately delaying service or disconnecting a customer’s call—in all four studies. Participants in the agency condition also reported less willingness to de-escalate—for example, by resolving the customer’s problem or politely asking them to stop behaving aggressively—in Studies 2 and 3a. In Study 3b, the agency group also rated de-escalation lower, but the difference was not statistically significant. Mediation analyses in Studies 3a and 3b linked greater sabotage in the agency condition to stronger beliefs that the customer deserved retaliation, and linked greater de-escalation in the compliance condition to stronger feelings of obligation to the employer. These findings suggest that encouraging employees to follow their own values, or “moral compass,” can promote retaliation against rude and aggressive customers, whereas emphasizing an organization’s service norms can discourage retaliation and support conflict resolution. We discuss how organizations can reconcile ensuring positive customer service experiences with respect for employee agency.
 
 ## Repository structure
 

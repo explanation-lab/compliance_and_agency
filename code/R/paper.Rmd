@@ -1,6 +1,5 @@
 ---
-title: "Conflicting values in individuals and organizations"
-author: "Sarah G. Milliron, John M. Doris, Kristin Smith-Crowe and Laura Niemi"
+title: "Mitigating Service Sabotage: Conflicting Values in Individuals and Organizations"
 output:
   bookdown::html_document2:
     toc: true

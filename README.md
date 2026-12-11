@@ -43,7 +43,7 @@ This research investigates the role of organizational norms in employees’ retr
 - `data/` contains anonymized data from all eight studies.
 - `docs/` contains the rendered analysis for viewing in a browser.
 - `figures/` contains the paper's figures, organized by study using the same structure as `data/`.
-- `materials/` contains preregistrations for all eight studies and survey PDFs for Supplementary Studies 1–4.
+- [`materials/`](materials/) contains the preregistration, Qualtrics survey (`survey.qsf`), and questionnaire PDF (`survey.pdf`) for each study.
 
 ## Preregistrations
 

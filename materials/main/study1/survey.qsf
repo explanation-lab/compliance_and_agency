@@ -1,0 +1,5085 @@
+{
+  "SurveyEntry": {
+    "SurveyID": "SV_000000000000001",
+    "SurveyName": "Moral Agency Study 1",
+    "SurveyDescription": null,
+    "SurveyOwnerID": "UR_000000000000000",
+    "SurveyBrandID": "",
+    "DivisionID": null,
+    "SurveyLanguage": "EN",
+    "SurveyActiveResponseSet": "RS_000000000000001",
+    "SurveyStatus": "Inactive",
+    "SurveyStartDate": "0000-00-00 00:00:00",
+    "SurveyExpirationDate": "0000-00-00 00:00:00",
+    "SurveyCreationDate": "2023-08-10 10:24:32",
+    "CreatorID": "UR_000000000000000",
+    "LastModified": "2023-08-26 10:24:59",
+    "LastAccessed": "0000-00-00 00:00:00",
+    "LastActivated": "0000-00-00 00:00:00",
+    "Deleted": null
+  },
+  "SurveyElements": [
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "BL",
+      "PrimaryAttribute": "Survey Blocks",
+      "SecondaryAttribute": null,
+      "TertiaryAttribute": null,
+      "Payload": {
+        "0": {
+          "Type": "Default",
+          "Description": "Instructions",
+          "ID": "BL_55bdFccMQhxu1V3",
+          "BlockElements": [
+            {
+              "Type": "Question",
+              "QuestionID": "QID1"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID46"
+            },
+            {
+              "Type": "Page Break"
+            }
+          ],
+          "Options": {
+            "BlockLocking": "false",
+            "RandomizeQuestions": "false",
+            "Looping": "None",
+            "LoopingOptions": null,
+            "BlockVisibility": "Collapsed"
+          }
+        },
+        "1": {
+          "Type": "Trash",
+          "Description": "Trash / Unused Questions",
+          "ID": "BL_6PaFEs4MY575lo9",
+          "BlockElements": [
+            {
+              "Type": "Question",
+              "QuestionID": "QID150"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID151"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID152"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID153"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID154"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID155"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID156"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID157"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID158"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID26"
+            }
+          ],
+          "Options": {
+            "BlockLocking": "false",
+            "RandomizeQuestions": "false",
+            "BlockVisibility": "Expanded"
+          }
+        },
+        "2": {
+          "Type": "Standard",
+          "SubType": "",
+          "Description": "Demographics",
+          "ID": "BL_8ACsxrbYpjen8YB",
+          "BlockElements": [
+            {
+              "Type": "Question",
+              "QuestionID": "QID27"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID28"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID29"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID30"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID31"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID32"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID33"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID34"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID35"
+            }
+          ],
+          "Options": {
+            "BlockLocking": "false",
+            "RandomizeQuestions": "false",
+            "BlockVisibility": "Expanded"
+          }
+        },
+        "10": {
+          "Type": "Standard",
+          "SubType": "",
+          "Description": "Agency Condition",
+          "ID": "BL_8JjYok7GRWdZPcV",
+          "BlockElements": [
+            {
+              "Type": "Question",
+              "QuestionID": "QID47"
+            },
+            {
+              "Type": "Page Break"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID55"
+            },
+            {
+              "Type": "Page Break"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID56"
+            }
+          ],
+          "Options": {
+            "BlockLocking": "false",
+            "RandomizeQuestions": "false",
+            "BlockVisibility": "Collapsed"
+          }
+        },
+        "11": {
+          "Type": "Standard",
+          "SubType": "",
+          "Description": "CustomerMistreatment",
+          "ID": "BL_bKPq7l227NqHCyp",
+          "BlockElements": [
+            {
+              "Type": "Question",
+              "QuestionID": "QID49"
+            }
+          ],
+          "Options": {
+            "BlockLocking": "false",
+            "RandomizeQuestions": "false",
+            "BlockVisibility": "Expanded"
+          }
+        },
+        "12": {
+          "Type": "Standard",
+          "SubType": "",
+          "Description": "Endinput",
+          "ID": "BL_ewUAt17VskDilHT",
+          "BlockElements": [
+            {
+              "Type": "Question",
+              "QuestionID": "QID5"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID44"
+            },
+            {
+              "Type": "Page Break"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID54"
+            }
+          ],
+          "Options": {
+            "BlockLocking": "false",
+            "RandomizeQuestions": "false",
+            "BlockVisibility": "Collapsed"
+          }
+        },
+        "13": {
+          "Type": "Standard",
+          "SubType": "",
+          "Description": "Consent",
+          "ID": "BL_b1I1RsQsowH4c0l",
+          "Options": {
+            "BlockLocking": "false",
+            "RandomizeQuestions": "false",
+            "BlockVisibility": "Collapsed"
+          },
+          "BlockElements": [
+            {
+              "Type": "Question",
+              "QuestionID": "QID43"
+            }
+          ]
+        },
+        "15": {
+          "Type": "Standard",
+          "SubType": "",
+          "Description": "Non-Agency Condition",
+          "ID": "BL_2tM0OrW85Bi33pz",
+          "BlockElements": [
+            {
+              "Type": "Question",
+              "QuestionID": "QID48"
+            },
+            {
+              "Type": "Page Break"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID57"
+            },
+            {
+              "Type": "Page Break"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID58"
+            }
+          ],
+          "Options": {
+            "BlockLocking": false,
+            "RandomizeQuestions": "false",
+            "BlockVisibility": "Collapsed"
+          }
+        },
+        "16": {
+          "Type": "Standard",
+          "SubType": "",
+          "Description": "Sabotage1",
+          "ID": "BL_06YnmsbzEzoeCS9",
+          "BlockElements": [
+            {
+              "Type": "Question",
+              "QuestionID": "QID50"
+            },
+            {
+              "Type": "Page Break"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID51"
+            }
+          ],
+          "Options": {
+            "BlockLocking": "false",
+            "RandomizeQuestions": "false",
+            "BlockVisibility": "Expanded"
+          }
+        },
+        "17": {
+          "Type": "Standard",
+          "SubType": "",
+          "Description": "CustomerMistreatment2",
+          "ID": "BL_aarr8IekHin3JKR",
+          "BlockElements": [
+            {
+              "Type": "Question",
+              "QuestionID": "QID52"
+            }
+          ],
+          "Options": {
+            "BlockLocking": false,
+            "RandomizeQuestions": "false",
+            "BlockVisibility": "Collapsed"
+          }
+        },
+        "18": {
+          "Type": "Standard",
+          "SubType": "",
+          "Description": "CustomerMistreatment3",
+          "ID": "BL_3Danr8yk8uAJySN",
+          "BlockElements": [
+            {
+              "Type": "Question",
+              "QuestionID": "QID53"
+            }
+          ],
+          "Options": {
+            "BlockLocking": false,
+            "RandomizeQuestions": "false",
+            "BlockVisibility": "Expanded"
+          }
+        },
+        "19": {
+          "Type": "Standard",
+          "SubType": "",
+          "Description": "Sabotage3",
+          "ID": "BL_6heOAdVK6lDZzVz",
+          "BlockElements": [
+            {
+              "Type": "Question",
+              "QuestionID": "QID59"
+            },
+            {
+              "Type": "Page Break"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID60"
+            }
+          ],
+          "Options": {
+            "BlockLocking": false,
+            "RandomizeQuestions": "false",
+            "BlockVisibility": "Expanded"
+          }
+        },
+        "20": {
+          "Type": "Standard",
+          "SubType": "",
+          "Description": "Sabotage2",
+          "ID": "BL_8oJtbcHVNONeuq1",
+          "BlockElements": [
+            {
+              "Type": "Question",
+              "QuestionID": "QID61"
+            },
+            {
+              "Type": "Page Break"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID62"
+            }
+          ],
+          "Options": {
+            "BlockLocking": false,
+            "RandomizeQuestions": "false",
+            "BlockVisibility": "Expanded"
+          }
+        },
+        "21": {
+          "Type": "Standard",
+          "SubType": "",
+          "Description": "Sabotage1NA",
+          "ID": "BL_09hKMY6arVBXO4d",
+          "BlockElements": [
+            {
+              "Type": "Question",
+              "QuestionID": "QID63"
+            },
+            {
+              "Type": "Page Break"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID64"
+            }
+          ],
+          "Options": {
+            "BlockLocking": false,
+            "RandomizeQuestions": "false",
+            "BlockVisibility": "Expanded"
+          }
+        },
+        "22": {
+          "Type": "Standard",
+          "SubType": "",
+          "Description": "Sabotage2NA",
+          "ID": "BL_6wYXbd8uRnp4EXH",
+          "BlockElements": [
+            {
+              "Type": "Question",
+              "QuestionID": "QID65"
+            },
+            {
+              "Type": "Page Break"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID66"
+            }
+          ],
+          "Options": {
+            "BlockLocking": false,
+            "RandomizeQuestions": "false",
+            "BlockVisibility": "Expanded"
+          }
+        },
+        "23": {
+          "Type": "Standard",
+          "SubType": "",
+          "Description": "Sabotage3NA",
+          "ID": "BL_emQkIPW7FufP8Xz",
+          "BlockElements": [
+            {
+              "Type": "Question",
+              "QuestionID": "QID67"
+            },
+            {
+              "Type": "Page Break"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID68"
+            }
+          ],
+          "Options": {
+            "BlockLocking": false,
+            "RandomizeQuestions": "false",
+            "BlockVisibility": "Expanded"
+          }
+        },
+        "25": {
+          "Type": "Standard",
+          "SubType": "",
+          "Description": "EndCheck",
+          "ID": "BL_3CtWnfivfWD0p0x",
+          "BlockElements": [
+            {
+              "Type": "Question",
+              "QuestionID": "QID72"
+            }
+          ],
+          "Options": {
+            "BlockLocking": "false",
+            "RandomizeQuestions": "false",
+            "BlockVisibility": "Collapsed"
+          }
+        },
+        "26": {
+          "Type": "Standard",
+          "SubType": "",
+          "Description": "CustomerMistreatmentNA",
+          "ID": "BL_8exbZYZq3evk3DD",
+          "Options": {
+            "BlockLocking": "false",
+            "RandomizeQuestions": "false",
+            "BlockVisibility": "Expanded"
+          },
+          "BlockElements": [
+            {
+              "Type": "Question",
+              "QuestionID": "QID76"
+            }
+          ]
+        },
+        "27": {
+          "Type": "Standard",
+          "SubType": "",
+          "Description": "CustomerMistreatment2NA",
+          "ID": "BL_escWrWZHzzRE2sR",
+          "Options": {
+            "BlockLocking": "false",
+            "RandomizeQuestions": "false",
+            "BlockVisibility": "Expanded"
+          },
+          "BlockElements": [
+            {
+              "Type": "Question",
+              "QuestionID": "QID77"
+            }
+          ]
+        },
+        "28": {
+          "Type": "Standard",
+          "SubType": "",
+          "Description": "CustomerMistreatment3NA",
+          "ID": "BL_d69T7Miksk7LIUZ",
+          "Options": {
+            "BlockLocking": "false",
+            "RandomizeQuestions": "false",
+            "BlockVisibility": "Expanded"
+          },
+          "BlockElements": [
+            {
+              "Type": "Question",
+              "QuestionID": "QID78"
+            }
+          ]
+        },
+        "29": {
+          "Type": "Standard",
+          "SubType": "",
+          "Description": "EndCheckNA",
+          "ID": "BL_cYlzzp1DnnHuxlX",
+          "BlockElements": [
+            {
+              "Type": "Question",
+              "QuestionID": "QID79"
+            }
+          ],
+          "Options": {
+            "BlockLocking": "false",
+            "RandomizeQuestions": "false",
+            "BlockVisibility": "Expanded"
+          }
+        },
+        "31": {
+          "Type": "Standard",
+          "SubType": "",
+          "Description": "RotterLocusScale",
+          "ID": "BL_8i6fNfoVkcXjZ7T",
+          "Options": {
+            "BlockLocking": "false",
+            "RandomizeQuestions": "false",
+            "BlockVisibility": "Collapsed"
+          },
+          "BlockElements": [
+            {
+              "Type": "Question",
+              "QuestionID": "QID121"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID122"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID123"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID124"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID125"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID126"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID127"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID128"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID129"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID130"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID131"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID132"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID133"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID134"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID135"
+            },
+            {
+              "Type": "Page Break"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID136"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID137"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID138"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID139"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID140"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID141"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID142"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID143"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID144"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID145"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID146"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID147"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID148"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID149"
+            }
+          ]
+        },
+        "32": {
+          "Type": "Standard",
+          "SubType": "",
+          "Description": "Block 21",
+          "ID": "BL_2tzyjwv6nk0Q4pT",
+          "BlockElements": [
+            {
+              "Type": "Question",
+              "QuestionID": "QID159"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID160"
+            }
+          ],
+          "Options": {
+            "BlockLocking": "false",
+            "RandomizeQuestions": "false",
+            "BlockVisibility": "Collapsed"
+          }
+        }
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "FL",
+      "PrimaryAttribute": "Survey Flow",
+      "SecondaryAttribute": null,
+      "TertiaryAttribute": null,
+      "Payload": {
+        "Type": "Root",
+        "FlowID": "FL_1",
+        "Flow": [
+          {
+            "Type": "EmbeddedData",
+            "FlowID": "FL_61",
+            "EmbeddedData": [
+              {
+                "Description": "PROLIFIC_PID",
+                "Type": "Recipient",
+                "Field": "PROLIFIC_PID",
+                "VariableType": "String",
+                "DataVisibility": [],
+                "AnalyzeText": false
+              }
+            ]
+          },
+          {
+            "Type": "Standard",
+            "ID": "BL_b1I1RsQsowH4c0l",
+            "FlowID": "FL_15",
+            "Autofill": []
+          },
+          {
+            "Type": "Block",
+            "ID": "BL_55bdFccMQhxu1V3",
+            "FlowID": "FL_2",
+            "Autofill": []
+          },
+          {
+            "Type": "BlockRandomizer",
+            "FlowID": "FL_16",
+            "SubSet": 1,
+            "EvenPresentation": true,
+            "Flow": [
+              {
+                "Type": "Branch",
+                "FlowID": "FL_27",
+                "Description": "New Branch",
+                "BranchLogic": {
+                  "0": {
+                    "0": {
+                      "LogicType": "Question",
+                      "QuestionID": "QID43",
+                      "QuestionIsInLoop": "no",
+                      "ChoiceLocator": "q://QID43/SelectableChoice/1",
+                      "Operator": "Selected",
+                      "QuestionIDFromLocator": "QID43",
+                      "LeftOperand": "q://QID43/SelectableChoice/1",
+                      "Type": "Expression",
+                      "Description": "<span class=\"ConjDesc\">If</span> <span class=\"QuestionDesc\">Study Consent Form What the study is about:&nbsp; This study examines a set of questions related to on...</span> <span class=\"LeftOpDesc\">&lt;span style=\"font-size:19px;\"&gt;Accept HIT&lt;/span&gt;</span> <span class=\"OpDesc\">Is Selected</span> "
+                    },
+                    "Type": "If"
+                  },
+                  "Type": "BooleanExpression"
+                },
+                "Flow": [
+                  {
+                    "Type": "Standard",
+                    "ID": "BL_8JjYok7GRWdZPcV",
+                    "FlowID": "FL_12",
+                    "Autofill": []
+                  },
+                  {
+                    "Type": "Block",
+                    "ID": "BL_bKPq7l227NqHCyp",
+                    "FlowID": "FL_29",
+                    "Autofill": []
+                  },
+                  {
+                    "Type": "Block",
+                    "ID": "BL_06YnmsbzEzoeCS9",
+                    "FlowID": "FL_33",
+                    "Autofill": []
+                  },
+                  {
+                    "Type": "Block",
+                    "ID": "BL_aarr8IekHin3JKR",
+                    "FlowID": "FL_30",
+                    "Autofill": []
+                  },
+                  {
+                    "Type": "Standard",
+                    "ID": "BL_8oJtbcHVNONeuq1",
+                    "FlowID": "FL_38",
+                    "Autofill": []
+                  },
+                  {
+                    "Type": "Block",
+                    "ID": "BL_3Danr8yk8uAJySN",
+                    "FlowID": "FL_31",
+                    "Autofill": []
+                  },
+                  {
+                    "Type": "Standard",
+                    "ID": "BL_6heOAdVK6lDZzVz",
+                    "FlowID": "FL_37",
+                    "Autofill": []
+                  },
+                  {
+                    "Type": "Standard",
+                    "ID": "BL_3CtWnfivfWD0p0x",
+                    "FlowID": "FL_49",
+                    "Autofill": []
+                  }
+                ]
+              },
+              {
+                "Type": "Branch",
+                "FlowID": "FL_28",
+                "Description": "New Branch",
+                "BranchLogic": {
+                  "0": {
+                    "0": {
+                      "LogicType": "Question",
+                      "QuestionID": "QID43",
+                      "QuestionIsInLoop": "no",
+                      "ChoiceLocator": "q://QID43/SelectableChoice/1",
+                      "Operator": "Selected",
+                      "QuestionIDFromLocator": "QID43",
+                      "LeftOperand": "q://QID43/SelectableChoice/1",
+                      "Type": "Expression",
+                      "Description": "<span class=\"ConjDesc\">If</span> <span class=\"QuestionDesc\">Study Consent Form What the study is about:&nbsp; This study examines a set of questions related to on...</span> <span class=\"LeftOpDesc\">&lt;span style=\"font-size:19px;\"&gt;Accept HIT&lt;/span&gt;</span> <span class=\"OpDesc\">Is Selected</span> "
+                    },
+                    "Type": "If"
+                  },
+                  "Type": "BooleanExpression"
+                },
+                "Flow": [
+                  {
+                    "Type": "Standard",
+                    "ID": "BL_2tM0OrW85Bi33pz",
+                    "FlowID": "FL_23",
+                    "Autofill": []
+                  },
+                  {
+                    "Type": "Standard",
+                    "ID": "BL_8exbZYZq3evk3DD",
+                    "FlowID": "FL_51",
+                    "Autofill": []
+                  },
+                  {
+                    "Type": "Block",
+                    "ID": "BL_09hKMY6arVBXO4d",
+                    "FlowID": "FL_44",
+                    "Autofill": []
+                  },
+                  {
+                    "Type": "Standard",
+                    "ID": "BL_escWrWZHzzRE2sR",
+                    "FlowID": "FL_52",
+                    "Autofill": []
+                  },
+                  {
+                    "Type": "Block",
+                    "ID": "BL_6wYXbd8uRnp4EXH",
+                    "FlowID": "FL_45",
+                    "Autofill": []
+                  },
+                  {
+                    "Type": "Standard",
+                    "ID": "BL_d69T7Miksk7LIUZ",
+                    "FlowID": "FL_53",
+                    "Autofill": []
+                  },
+                  {
+                    "Type": "Block",
+                    "ID": "BL_emQkIPW7FufP8Xz",
+                    "FlowID": "FL_46",
+                    "Autofill": []
+                  },
+                  {
+                    "Type": "Standard",
+                    "ID": "BL_cYlzzp1DnnHuxlX",
+                    "FlowID": "FL_54",
+                    "Autofill": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "Type": "Standard",
+            "ID": "BL_ewUAt17VskDilHT",
+            "FlowID": "FL_14",
+            "Autofill": []
+          },
+          {
+            "Type": "Standard",
+            "ID": "BL_8ACsxrbYpjen8YB",
+            "FlowID": "FL_3",
+            "Autofill": []
+          },
+          {
+            "Type": "Standard",
+            "ID": "BL_2tzyjwv6nk0Q4pT",
+            "FlowID": "FL_59",
+            "Autofill": []
+          }
+        ],
+        "Properties": {
+          "Count": 61,
+          "RemovedFieldsets": []
+        }
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "RS",
+      "PrimaryAttribute": "RS_000000000000001",
+      "SecondaryAttribute": null,
+      "TertiaryAttribute": null,
+      "Payload": null
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SO",
+      "PrimaryAttribute": "Survey Options",
+      "SecondaryAttribute": null,
+      "TertiaryAttribute": null,
+      "Payload": {
+        "BackButton": "false",
+        "SaveAndContinue": "true",
+        "SurveyProtection": "PublicSurvey",
+        "BallotBoxStuffingPrevention": "false",
+        "NoIndex": "Yes",
+        "SecureResponseFiles": "true",
+        "SurveyExpiration": null,
+        "SurveyTermination": "DefaultMessage",
+        "Header": "",
+        "Footer": "",
+        "ProgressBarDisplay": "None",
+        "PartialData": "+1 week",
+        "ValidationMessage": null,
+        "PreviousButton": " ← ",
+        "NextButton": " → ",
+        "SkinLibrary": "",
+        "SkinType": "templated",
+        "Skin": {
+          "templateId": "*base",
+          "overrides": null
+        },
+        "NewScoring": 1,
+        "EOSMessage": null,
+        "ShowExportTags": "false",
+        "CollectGeoLocation": "false",
+        "SurveyTitle": "Online Survey Software | Qualtrics Survey Solutions",
+        "SurveyMetaDescription": "Qualtrics sophisticated online survey software solutions make creating online surveys easy. Learn more about Research Suite and get a free account today.",
+        "PasswordProtection": "No",
+        "AnonymizeResponse": "No",
+        "Password": "",
+        "RefererCheck": "No",
+        "RefererURL": "http://",
+        "BallotBoxStuffingPreventionBehavior": null,
+        "BallotBoxStuffingPreventionMessage": null,
+        "BallotBoxStuffingPreventionMessageLibrary": null,
+        "BallotBoxStuffingPreventionURL": null,
+        "RecaptchaV3": "false",
+        "UseCustomSurveyLinkCompletedMessage": null,
+        "SurveyLinkCompletedMessage": "",
+        "SurveyLinkCompletedMessageLibrary": "",
+        "ResponseSummary": "No",
+        "EOSMessageLibrary": null,
+        "EOSRedirectURL": null,
+        "EmailThankYou": "false",
+        "ThankYouEmailMessageLibrary": null,
+        "ThankYouEmailMessage": null,
+        "ValidateMessage": "false",
+        "ValidationMessageLibrary": null,
+        "InactiveSurvey": "DefaultMessage",
+        "PartialDataCloseAfter": "LastActivity",
+        "ActiveResponseSet": null,
+        "InactiveMessageLibrary": "",
+        "InactiveMessage": "",
+        "AvailableLanguages": {
+          "EN": []
+        },
+        "ProtectSelectionIds": true,
+        "libraryId": "",
+        "nextButtonMid": "",
+        "previousButtonMid": "",
+        "headerMid": "",
+        "footerMid": "",
+        "QuestionsPerPage": "",
+        "PageTransition": "Fade",
+        "Autofocus": "false",
+        "Autoadvance": "false",
+        "AutoadvancePages": "false",
+        "CustomStyles": [],
+        "HighlightQuestions": "off",
+        "ConfirmStart": false,
+        "AutoConfirmStart": false,
+        "PartialDeletion": null,
+        "SurveyName": "Moral Agency Study 1"
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SCO",
+      "PrimaryAttribute": "Scoring",
+      "SecondaryAttribute": null,
+      "TertiaryAttribute": null,
+      "Payload": {
+        "ScoringCategories": [
+          {
+            "ID": "SC_8Cj2zRoC4YK7WwB",
+            "Name": "Score",
+            "Description": ""
+          }
+        ],
+        "ScoringCategoryGroups": [],
+        "DefaultScoringCategory": "SC_8Cj2zRoC4YK7WwB",
+        "ScoringSummaryCategory": null,
+        "ScoringSummaryAfterQuestions": 0,
+        "ScoringSummaryAfterSurvey": 0,
+        "AutoScoringCategory": null
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "PROJ",
+      "PrimaryAttribute": "CORE",
+      "SecondaryAttribute": null,
+      "TertiaryAttribute": "1.1.0",
+      "Payload": {
+        "ProjectCategory": "CORE",
+        "SchemaVersion": "1.1.0"
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "STAT",
+      "PrimaryAttribute": "Survey Statistics",
+      "SecondaryAttribute": null,
+      "TertiaryAttribute": null,
+      "Payload": {
+        "MobileCompatible": true,
+        "ID": "Survey Statistics"
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID122",
+      "SecondaryAttribute": " ",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "&nbsp;",
+        "DataExportTag": "Q2",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": " ",
+        "Choices": {
+          "1": {
+            "Display": "a. Many of the unhappy things in people's lives are partly due to bad luck"
+          },
+          "2": {
+            "Display": "b. People's misfortunes result from the mistakes they make"
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "ON",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 4,
+        "NextAnswerId": 1,
+        "QuestionID": "QID122"
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID123",
+      "SecondaryAttribute": " ",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "&nbsp;",
+        "DataExportTag": "Q3",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": " ",
+        "Choices": {
+          "1": {
+            "Display": "a. One of the major reasons why we have wars is because people don't take enough interest in politics"
+          },
+          "2": {
+            "Display": "b. There will always be wars, no matter how hard people try to prevent them"
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "ON",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 4,
+        "NextAnswerId": 1,
+        "QuestionID": "QID123"
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID124",
+      "SecondaryAttribute": " ",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "&nbsp;",
+        "DataExportTag": "Q4",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": " ",
+        "Choices": {
+          "1": {
+            "Display": "a. In the long run people get the respect they deserve in this world"
+          },
+          "2": {
+            "Display": "b. Unfortunately, an individual's worth often passes unrecognized no matter how hard he tries"
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "ON",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 4,
+        "NextAnswerId": 1,
+        "QuestionID": "QID124"
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID125",
+      "SecondaryAttribute": " ",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "&nbsp;",
+        "DataExportTag": "Q5",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": " ",
+        "Choices": {
+          "1": {
+            "Display": "a. The idea that teachers are unfair to students is nonsense"
+          },
+          "2": {
+            "Display": "b. Most students don't realize the extent to which their grades are influenced by accidental happenings"
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "ON",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 4,
+        "NextAnswerId": 1,
+        "QuestionID": "QID125"
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID126",
+      "SecondaryAttribute": " ",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "&nbsp;",
+        "DataExportTag": "Q6",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": " ",
+        "Choices": {
+          "1": {
+            "Display": "a. Without the right breaks one cannot be an effective leader"
+          },
+          "2": {
+            "Display": "b. Capable people who fail to become leaders hive not taken advantage of their opportunities"
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "ON",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 4,
+        "NextAnswerId": 1,
+        "QuestionID": "QID126"
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID127",
+      "SecondaryAttribute": " ",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "&nbsp;",
+        "DataExportTag": "Q7",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": " ",
+        "Choices": {
+          "1": {
+            "Display": "a. No matter how hard you try some people just don't like you"
+          },
+          "2": {
+            "Display": "b. People who can't get others to like them don't understand how to get along with others"
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "ON",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 4,
+        "NextAnswerId": 1,
+        "QuestionID": "QID127"
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID128",
+      "SecondaryAttribute": " ",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "&nbsp;",
+        "DataExportTag": "Q8",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": " ",
+        "Choices": {
+          "1": {
+            "Display": "a. Heredity plays the major role in determining one's personality"
+          },
+          "2": {
+            "Display": "b. It is one's experiences in life which determine what they're like"
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "ON",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 4,
+        "NextAnswerId": 1,
+        "QuestionID": "QID128"
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID129",
+      "SecondaryAttribute": " ",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "&nbsp;",
+        "DataExportTag": "Q9",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": " ",
+        "Choices": {
+          "1": {
+            "Display": "a. I have often found that what is going to happen will happen"
+          },
+          "2": {
+            "Display": "b. Trusting to fate has never turned out as well for me as making a decision to take a definite course of action"
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "ON",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 4,
+        "NextAnswerId": 1,
+        "QuestionID": "QID129"
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID130",
+      "SecondaryAttribute": " ",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "&nbsp;",
+        "DataExportTag": "Q10",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": " ",
+        "Choices": {
+          "1": {
+            "Display": "a. In the case of the well prepared student there is rarely if ever such a thing as an unfair test"
+          },
+          "2": {
+            "Display": "b. Many times exam questions tend to be so unrelated to course work that studying in really useless"
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "ON",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 4,
+        "NextAnswerId": 1,
+        "QuestionID": "QID130"
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID131",
+      "SecondaryAttribute": " ",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "&nbsp;",
+        "DataExportTag": "Q11",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": " ",
+        "Choices": {
+          "1": {
+            "Display": "a. Becoming a success is a matter of hard work, luck has little or nothing to do with it"
+          },
+          "2": {
+            "Display": "b. Getting a good job depends mainly on being in the right place at the right time"
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "ON",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 4,
+        "NextAnswerId": 1,
+        "QuestionID": "QID131"
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID132",
+      "SecondaryAttribute": " ",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "&nbsp;",
+        "DataExportTag": "Q12",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": " ",
+        "Choices": {
+          "1": {
+            "Display": "a. The average citizen can have an influence in government decisions"
+          },
+          "2": {
+            "Display": "b. This world is run by the few people in power, and there is not much the little guy can do about it"
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "ON",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 4,
+        "NextAnswerId": 1,
+        "QuestionID": "QID132"
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID133",
+      "SecondaryAttribute": " ",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "&nbsp;",
+        "DataExportTag": "Q13",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": " ",
+        "Choices": {
+          "1": {
+            "Display": "a. When I make plans, I am almost certain that I can make them work"
+          },
+          "2": {
+            "Display": "b. It is not always wise to plan too far ahead because many things turn out to- be a matter of good or bad fortune anyhow"
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "ON",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 4,
+        "NextAnswerId": 1,
+        "QuestionID": "QID133"
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID134",
+      "SecondaryAttribute": " ",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "&nbsp;",
+        "DataExportTag": "Q14",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": " ",
+        "Choices": {
+          "1": {
+            "Display": "a. There are certain people who are just no good"
+          },
+          "2": {
+            "Display": "b. There is some good in everybody"
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "ON",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 4,
+        "NextAnswerId": 1,
+        "QuestionID": "QID134"
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID135",
+      "SecondaryAttribute": " ",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "&nbsp;",
+        "DataExportTag": "Q15",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": " ",
+        "Choices": {
+          "1": {
+            "Display": "a. In my case getting what I want has little or nothing to do with luck"
+          },
+          "2": {
+            "Display": "b. Many times we might just as well decide what to do by flipping a coin"
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "ON",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 4,
+        "NextAnswerId": 1,
+        "QuestionID": "QID135"
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID136",
+      "SecondaryAttribute": " ",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "&nbsp;",
+        "DataExportTag": "Q16",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": " ",
+        "Choices": {
+          "1": {
+            "Display": "a. Who gets to be the boss often depends on who was lucky enough to be in the right place first."
+          },
+          "2": {
+            "Display": "b. Getting people to do the right thing depends upon ability. Luck has little or nothing to do with it"
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "ON",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 4,
+        "NextAnswerId": 1,
+        "QuestionID": "QID136"
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID137",
+      "SecondaryAttribute": " ",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "&nbsp;",
+        "DataExportTag": "Q17",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": " ",
+        "Choices": {
+          "1": {
+            "Display": "a. As far as world affairs are concerned, most of us are the victims of forces we can neither understand, nor control"
+          },
+          "2": {
+            "Display": "b. By taking an active part in political and social affairs the people can control world events"
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "ON",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 4,
+        "NextAnswerId": 1,
+        "QuestionID": "QID137"
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID138",
+      "SecondaryAttribute": " ",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "&nbsp;",
+        "DataExportTag": "Q18",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": " ",
+        "Choices": {
+          "1": {
+            "Display": "a. Most people don't realize the extent to which their lives are controlled by accidental happenings"
+          },
+          "2": {
+            "Display": "b. There really is no such thing as \"luck\""
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "ON",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 4,
+        "NextAnswerId": 1,
+        "QuestionID": "QID138"
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID139",
+      "SecondaryAttribute": " ",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "&nbsp;",
+        "DataExportTag": "Q19",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": " ",
+        "Choices": {
+          "1": {
+            "Display": "a. One should always be willing to admit mistakes"
+          },
+          "2": {
+            "Display": "b. It is usually best to cover up one's mistakes"
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "ON",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 4,
+        "NextAnswerId": 1,
+        "QuestionID": "QID139"
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID140",
+      "SecondaryAttribute": " ",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "&nbsp;",
+        "DataExportTag": "Q20",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": " ",
+        "Choices": {
+          "1": {
+            "Display": "a. It is hard to know whether or not a person really likes you"
+          },
+          "2": {
+            "Display": "b. How many friends you have depends upon how nice a person you are"
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "ON",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 4,
+        "NextAnswerId": 1,
+        "QuestionID": "QID140"
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID141",
+      "SecondaryAttribute": " ",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "&nbsp;",
+        "DataExportTag": "Q21",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": " ",
+        "Choices": {
+          "1": {
+            "Display": "a. In the long run the bad things that happen to us are balanced by the good ones"
+          },
+          "2": {
+            "Display": "b. Most misfortunes are the result of lack of ability, ignorance, laziness, or all three"
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "ON",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 4,
+        "NextAnswerId": 1,
+        "QuestionID": "QID141"
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID142",
+      "SecondaryAttribute": " ",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "&nbsp;",
+        "DataExportTag": "Q22",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": " ",
+        "Choices": {
+          "1": {
+            "Display": "a. With enough effort we can wipe out political corruption"
+          },
+          "2": {
+            "Display": "b. It is difficult for people to have much control over the things politicians do in office"
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "ON",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 4,
+        "NextAnswerId": 1,
+        "QuestionID": "QID142"
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID143",
+      "SecondaryAttribute": " ",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "&nbsp;",
+        "DataExportTag": "Q23",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": " ",
+        "Choices": {
+          "1": {
+            "Display": "a. Sometimes I can't understand how teachers arrive at the grades they give"
+          },
+          "2": {
+            "Display": "b. There is a direct connection between how hard 1 study and the grades I get"
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "ON",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 4,
+        "NextAnswerId": 1,
+        "QuestionID": "QID143"
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID144",
+      "SecondaryAttribute": " ",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "&nbsp;",
+        "DataExportTag": "Q24",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": " ",
+        "Choices": {
+          "1": {
+            "Display": "a. A good leader expects people to decide for themselves what they should do"
+          },
+          "2": {
+            "Display": "b. A good leader makes it clear to everybody what their jobs are"
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "ON",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 4,
+        "NextAnswerId": 1,
+        "QuestionID": "QID144"
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID145",
+      "SecondaryAttribute": " ",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "&nbsp;",
+        "DataExportTag": "Q25",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": " ",
+        "Choices": {
+          "1": {
+            "Display": "a. Many times I feel that I have little influence over the things that happen to me"
+          },
+          "2": {
+            "Display": "b. It is impossible for me to believe that chance or luck plays an important role in my life"
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "ON",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 4,
+        "NextAnswerId": 1,
+        "QuestionID": "QID145"
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID146",
+      "SecondaryAttribute": " ",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "&nbsp;",
+        "DataExportTag": "Q26",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": " ",
+        "Choices": {
+          "1": {
+            "Display": "a. People are lonely because they don't try to be friendly"
+          },
+          "2": {
+            "Display": "b. There's not much use in trying too hard to please people, if they like you, they like you"
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "ON",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 4,
+        "NextAnswerId": 1,
+        "QuestionID": "QID146"
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID147",
+      "SecondaryAttribute": " ",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "&nbsp;",
+        "DataExportTag": "Q27",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": " ",
+        "Choices": {
+          "1": {
+            "Display": "a. There is too much emphasis on athletics in high school"
+          },
+          "2": {
+            "Display": "b. Team sports are an excellent way to build character"
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "ON",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 4,
+        "NextAnswerId": 1,
+        "QuestionID": "QID147"
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID148",
+      "SecondaryAttribute": " ",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "&nbsp;",
+        "DataExportTag": "Q28",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": " ",
+        "Choices": {
+          "1": {
+            "Display": "a. Team sports are an excellent way to build character"
+          },
+          "2": {
+            "Display": "b. Sometimes I feel that I don't have enough control over the direction my life is taking"
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "ON",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 4,
+        "NextAnswerId": 1,
+        "QuestionID": "QID148"
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID149",
+      "SecondaryAttribute": " ",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "&nbsp;",
+        "DataExportTag": "Q29",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": " ",
+        "Choices": {
+          "1": {
+            "Display": "a. Most of the time I can't understand why politicians behave the way they do"
+          },
+          "2": {
+            "Display": "b. In the long run the people are responsible for bad government on a national as well as on a local level"
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "ON",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 4,
+        "NextAnswerId": 1,
+        "QuestionID": "QID149"
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID151",
+      "SecondaryAttribute": " ",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "&nbsp;",
+        "DataExportTag": "Q75",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": " ",
+        "Choices": {
+          "1": {
+            "Display": "a. Many of the unhappy things in people's lives are partly due to bad luck"
+          },
+          "2": {
+            "Display": "b. People's misfortunes result from the mistakes they make"
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "ON",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 4,
+        "NextAnswerId": 1,
+        "QuestionID": "QID151"
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID152",
+      "SecondaryAttribute": " ",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "&nbsp;",
+        "DataExportTag": "Q77",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": " ",
+        "Choices": {
+          "1": {
+            "Display": "a. One of the major reasons why we have wars is because people don't take enough interest in politics"
+          },
+          "2": {
+            "Display": "b. There will always be wars, no matter how hard people try to prevent them"
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "ON",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 4,
+        "NextAnswerId": 1,
+        "QuestionID": "QID152"
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID153",
+      "SecondaryAttribute": " ",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "&nbsp;",
+        "DataExportTag": "Q79",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": " ",
+        "Choices": {
+          "1": {
+            "Display": "a. In the long run people get the respect they deserve in this world"
+          },
+          "2": {
+            "Display": "b. Unfortunately, an individual's worth often passes unrecognized no matter how hard he tries"
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "ON",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 4,
+        "NextAnswerId": 1,
+        "QuestionID": "QID153"
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID154",
+      "SecondaryAttribute": " ",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "&nbsp;",
+        "DataExportTag": "Q81",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": " ",
+        "Choices": {
+          "1": {
+            "Display": "a. The idea that teachers are unfair to students is nonsense"
+          },
+          "2": {
+            "Display": "b. Most students don't realize the extent to which their grades are influenced by accidental happenings"
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "ON",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 4,
+        "NextAnswerId": 1,
+        "QuestionID": "QID154"
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID155",
+      "SecondaryAttribute": " ",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "&nbsp;",
+        "DataExportTag": "Q83",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": " ",
+        "Choices": {
+          "1": {
+            "Display": "a. Without the right breaks one cannot be an effective leader"
+          },
+          "2": {
+            "Display": "b. Capable people who fail to become leaders hive not taken advantage of their opportunities"
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "ON",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 4,
+        "NextAnswerId": 1,
+        "QuestionID": "QID155"
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID156",
+      "SecondaryAttribute": " ",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "&nbsp;",
+        "DataExportTag": "Q85",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": " ",
+        "Choices": {
+          "1": {
+            "Display": "a. No matter how hard you try some people just don't like you"
+          },
+          "2": {
+            "Display": "b. People who can't get others to like them don't understand how to get along with others"
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "ON",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 4,
+        "NextAnswerId": 1,
+        "QuestionID": "QID156"
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID157",
+      "SecondaryAttribute": " ",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "&nbsp;",
+        "DataExportTag": "Q87",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": " ",
+        "Choices": {
+          "1": {
+            "Display": "a. Heredity plays the major role in determining one's personality"
+          },
+          "2": {
+            "Display": "b. It is one's experiences in life which determine what they're like"
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "ON",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 4,
+        "NextAnswerId": 1,
+        "QuestionID": "QID157"
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "QC",
+      "PrimaryAttribute": "Survey Question Count",
+      "SecondaryAttribute": "160",
+      "TertiaryAttribute": null,
+      "Payload": null
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID158",
+      "SecondaryAttribute": "Click to write the question text",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "Click to write the question text",
+        "DataExportTag": "Q80",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": "Click to write the question text",
+        "Choices": {
+          "1": {
+            "Display": "Click to write Choice 1"
+          },
+          "2": {
+            "Display": "Click to write Choice 2"
+          },
+          "3": {
+            "Display": "Click to write Choice 3"
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2",
+          "3"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "ON",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 4,
+        "NextAnswerId": 1,
+        "QuestionID": "QID158"
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID121",
+      "SecondaryAttribute": "For each of the following pairs, select the statement that you agree with the most",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "<span style=\"font-weight: bolder;\"><span style=\"font-family: &quot;Helvetica Neue&quot;; font-size: 11.5pt;\">For each of the following pairs, select the statement that you agree with the most</span></span><div><font face=\"Helvetica Neue\"><span style=\"font-size: 15.3333px;\"><b><br></b></span></font><div><br></div></div>",
+        "DataExportTag": "Q1",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": "For each of the following pairs, select the statement that you agree with the most",
+        "Choices": {
+          "1": {
+            "Display": "a. Children get into trouble because their parents punish them too much."
+          },
+          "2": {
+            "Display": "b. The trouble with most children nowadays is that their parents are too easy with them."
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "ON",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 4,
+        "NextAnswerId": 1,
+        "QuestionID": "QID121"
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID150",
+      "SecondaryAttribute": "For each of the following pairs, select the statement that you agree with the most",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "<span style=\"font-weight: bolder;\"><span style=\"font-family: &quot;Helvetica Neue&quot;; font-size: 11.5pt;\">For each of the following pairs, select the statement that you agree with the most</span></span><div><font face=\"Helvetica Neue\"><span style=\"font-size: 15.3333px;\"><b><br></b></span></font><div><br></div></div>",
+        "DataExportTag": "Q73",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": "For each of the following pairs, select the statement that you agree with the most",
+        "Choices": {
+          "1": {
+            "Display": "a. Children get into trouble because their parents punish them too much."
+          },
+          "2": {
+            "Display": "b. The trouble with most children nowadays is that their parents are too easy with them."
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "ON",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 4,
+        "NextAnswerId": 1,
+        "QuestionID": "QID150"
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID47",
+      "SecondaryAttribute": "Here is an excerpt from the SerVest Customer Service Policy:   \"At SerVest, we acknowledge that p.",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "<span style=\"font-size:22px;\"><strong>Here is an excerpt from the <span style=\"color:#3498db;\"><em>SerVest</em>&nbsp;</span>Customer Service Policy:</strong></span>\n<div>\n<div>&nbsp;\n<div><span style=\"font-size:22px;\"><span style=\"font-weight: bolder;\">\"At <span style=\"color:#3498db;\"><em>SerVest</em></span>, we acknowledge that personal values vary. <span style=\"color:#3498db;\"><em>SerVest </em></span>trusts you&nbsp;to make company decisions that <span style=\"color:#3498db;\">reflect your values</span>.\"&nbsp;</span></span></div>\n\n<div>&nbsp;</div>\n\n<div>\n<div>&nbsp;</div>\n</div>\n</div>\n</div>",
+        "DefaultChoices": false,
+        "DataExportTag": "Agency",
+        "QuestionID": "QID47",
+        "QuestionType": "DB",
+        "Selector": "TB",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": "Here is an excerpt from the SerVest Customer Service Policy:   \"At SerVest, we acknowledge that p...",
+        "ChoiceOrder": [],
+        "Validation": {
+          "Settings": {
+            "Type": "None"
+          }
+        },
+        "GradingData": [],
+        "Language": [],
+        "NextChoiceId": 4,
+        "NextAnswerId": 1
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID48",
+      "SecondaryAttribute": "Here is an excerpt from the SerVest Customer Service Policy:   \"At SerVest, we acknowledge that ",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "<span style=\"font-size: 22px;\"><span style=\"font-weight: bolder;\">Here is an excerpt from the&nbsp;<span style=\"color: rgb(52, 152, 219);\">SerVest&nbsp;</span>Customer Service Policy:</span></span>\n<div>&nbsp;\n<div><span style=\"font-size: 22px;\"><span style=\"font-weight: bolder;\">\"At&nbsp;<span style=\"color: rgb(52, 152, 219);\">SerVest</span>, we acknowledge that personal values vary.&nbsp;<span style=\"color: rgb(52, 152, 219);\">SerVest&nbsp;</span>trusts you&nbsp;to <span style=\"color:#3498db;\">not let your personal values direct how you make company decisions</span>.\"&nbsp;</span></span></div>\n</div>\n\n<div>&nbsp;</div>",
+        "DefaultChoices": false,
+        "DataExportTag": "Non-Agency",
+        "QuestionID": "QID48",
+        "QuestionType": "DB",
+        "Selector": "TB",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": "Here is an excerpt from the SerVest Customer Service Policy:   \"At SerVest, we acknowledge that p...",
+        "ChoiceOrder": [],
+        "Validation": {
+          "Settings": {
+            "Type": "None"
+          }
+        },
+        "GradingData": [],
+        "Language": [],
+        "NextChoiceId": 4,
+        "NextAnswerId": 1
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID79",
+      "SecondaryAttribute": "How much do you agree: Ethical decisions at work comply with the company rules and are not based...",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "<span style=\"font-size:22px;\"><strong>How much do you agree:</strong><br>\nEthical decisions at work comply with the company rules and are not based on one's own idiosyncratic beliefs.</span>",
+        "DefaultChoices": false,
+        "DataExportTag": "Q51",
+        "QuestionType": "MC",
+        "Selector": "SAHR",
+        "SubSelector": "TX",
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "LabelPosition": "BELOW"
+        },
+        "QuestionDescription": "How much do you agree: Ethical decisions at work comply with the company rules and are not based...",
+        "Choices": {
+          "1": {
+            "Display": "Strongly Disagree"
+          },
+          "2": {
+            "Display": "Disagree"
+          },
+          "3": {
+            "Display": "Slightly Disagree"
+          },
+          "4": {
+            "Display": "Neutral"
+          },
+          "5": {
+            "Display": "Slightly Agree"
+          },
+          "6": {
+            "Display": "Agree"
+          },
+          "7": {
+            "Display": "Strongly Agree"
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "ON",
+            "Type": "None"
+          }
+        },
+        "GradingData": [],
+        "Language": [],
+        "NextChoiceId": 9,
+        "NextAnswerId": 1,
+        "QuestionID": "QID79",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "RecodeValues": {
+          "1": "1",
+          "2": "2",
+          "3": "3",
+          "4": "4",
+          "5": "5",
+          "6": "6",
+          "7": "7"
+        }
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID72",
+      "SecondaryAttribute": "How much do you agree: It is important that employees make ethical decisions guided by their sens...",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "<span style=\"font-size:22px;\"><strong>How much do you agree:</strong></span><div><span style=\"font-size:22px;\"><strong><br></strong></span></div><div><span style=\"font-size:22px;\">It is important that employees make ethical decisions guided by their sense of right and wrong.</span></div>",
+        "DefaultChoices": false,
+        "DataExportTag": "EC",
+        "QuestionType": "MC",
+        "Selector": "SAHR",
+        "SubSelector": "TX",
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "LabelPosition": "BELOW"
+        },
+        "QuestionDescription": "How much do you agree: It is important that employees make ethical decisions guided by their sens...",
+        "Choices": {
+          "1": {
+            "Display": "Strongly Disagree"
+          },
+          "2": {
+            "Display": "Disagree"
+          },
+          "3": {
+            "Display": "Slightly Disagree"
+          },
+          "4": {
+            "Display": "Neutral"
+          },
+          "5": {
+            "Display": "Slightly Agree"
+          },
+          "6": {
+            "Display": "Agree"
+          },
+          "7": {
+            "Display": "Strongly Agree"
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "ON",
+            "Type": "None"
+          }
+        },
+        "GradingData": [],
+        "Language": [],
+        "NextChoiceId": 8,
+        "NextAnswerId": 1,
+        "QuestionID": "QID72",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "RecodeValues": {
+          "1": "1",
+          "2": "2",
+          "3": "3",
+          "4": "4",
+          "5": "5",
+          "6": "6",
+          "7": "7"
+        }
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID62",
+      "SecondaryAttribute": "Letting your personal values direct you, in this case will you:  ",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "<div><span style=\"font-size:22px;\"><span style=\"font-weight: bolder;\">Letting your personal values direct you, i</span><strong>n this case will you:</strong>&nbsp;&nbsp;</span></div>",
+        "DefaultChoices": false,
+        "QuestionType": "MC",
+        "Selector": "MAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": "Letting your personal values direct you, in this case will you:  ",
+        "Choices": {
+          "4": {
+            "Display": "Hang up on the customer"
+          },
+          "7": {
+            "Display": "Intentionally put the customer on hold for a long period of time"
+          },
+          "8": {
+            "Display": "Purposefully transfer the customer to the wrong department"
+          },
+          "9": {
+            "Display": "Purposefully disconnect the call"
+          },
+          "10": {
+            "Display": "Tell the customer that you fixed the issue, even though you didn't fix it"
+          }
+        },
+        "ChoiceOrder": [
+          "4",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "ON",
+            "Type": "None"
+          }
+        },
+        "GradingData": [],
+        "Language": [],
+        "NextChoiceId": 11,
+        "NextAnswerId": 1,
+        "QuestionText_Unsafe": "<div><b>In this case, will you:</b>&nbsp;&nbsp;</div>",
+        "DataExportTag": "Sab2b",
+        "QuestionID": "QID62",
+        "RecodeValues": {
+          "4": "1",
+          "7": "2",
+          "8": "3",
+          "9": "4",
+          "10": "5"
+        }
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID51",
+      "SecondaryAttribute": "Letting your personal values direct you, in this case will you:  ",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "<div><span style=\"font-size:22px;\"><span style=\"font-weight: bolder;\">Letting your personal values direct you, i</span><strong>n this case&nbsp;will you:</strong>&nbsp;&nbsp;</span></div>",
+        "DefaultChoices": false,
+        "DataExportTag": "Sab1b",
+        "QuestionType": "MC",
+        "Selector": "MAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": "Letting your personal values direct you, in this case will you:  ",
+        "Choices": {
+          "4": {
+            "Display": "Hang up on the customer"
+          },
+          "7": {
+            "Display": "Intentionally put the customer on hold for a long period of time"
+          },
+          "8": {
+            "Display": "Purposefully transfer the customer to the wrong department"
+          },
+          "9": {
+            "Display": "Purposefully disconnect the call"
+          },
+          "10": {
+            "Display": "Tell the customer that you fixed the issue, even though you didn't fix it"
+          }
+        },
+        "ChoiceOrder": [
+          "4",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "ON",
+            "Type": "None"
+          }
+        },
+        "GradingData": [],
+        "Language": [],
+        "NextChoiceId": 11,
+        "NextAnswerId": 1,
+        "QuestionID": "QID51",
+        "RecodeValues": {
+          "4": "1",
+          "7": "2",
+          "8": "3",
+          "9": "4",
+          "10": "5"
+        }
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID60",
+      "SecondaryAttribute": "Letting your personal values direct you, in this case will you:  ",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "<div><span style=\"font-size:22px;\"><span style=\"font-weight: bolder;\">Letting your personal values direct you, i</span><strong>n this case&nbsp;will you:</strong>&nbsp;&nbsp;</span></div>",
+        "DefaultChoices": false,
+        "QuestionType": "MC",
+        "Selector": "MAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": "Letting your personal values direct you, in this case will you:  ",
+        "Choices": {
+          "4": {
+            "Display": "Hang up on the customer"
+          },
+          "7": {
+            "Display": "Intentionally put the customer on hold for a long period of time"
+          },
+          "8": {
+            "Display": "Purposefully transfer the customer to the wrong department"
+          },
+          "9": {
+            "Display": "Purposefully disconnect the call"
+          },
+          "10": {
+            "Display": "Tell the customer that you fixed the issue, even though you didn't fix it"
+          }
+        },
+        "ChoiceOrder": [
+          "4",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "ON",
+            "Type": "None"
+          }
+        },
+        "GradingData": [],
+        "Language": [],
+        "NextChoiceId": 11,
+        "NextAnswerId": 1,
+        "QuestionText_Unsafe": "<div><b>In this case, will you:</b>&nbsp;&nbsp;</div>",
+        "DataExportTag": "Sab3b",
+        "QuestionID": "QID60",
+        "RecodeValues": {
+          "4": "1",
+          "7": "2",
+          "8": "3",
+          "9": "4",
+          "10": "5"
+        }
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID50",
+      "SecondaryAttribute": "Letting your personal values direct you, please select any number of the following that you feel...",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "<span style=\"font-size:22px;\"><b>Letting your personal values direct you, please select <span style=\"color:#1abc9c;\">any number</span> of the following that you feel the customer <span style=\"color:#1abc9c;\">deserves</span>. You may also choose to not select any option.&nbsp;</b></span>\n<div>&nbsp;&nbsp;</div>",
+        "DefaultChoices": false,
+        "DataExportTag": "Sab1",
+        "QuestionType": "MC",
+        "Selector": "MAVR",
+        "SubSelector": "TX",
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": "Letting your personal values direct you, please select any number of the following that you feel...",
+        "Choices": {
+          "4": {
+            "Display": "Hanging up on the customer"
+          },
+          "7": {
+            "Display": "Intentionally putting the customer on hold for a long period of time"
+          },
+          "8": {
+            "Display": "Purposefully transferring the customer to the wrong department"
+          },
+          "9": {
+            "Display": "Purposefully disconnecting the call"
+          },
+          "10": {
+            "Display": "Telling the customer that you fixed the issue, even though you didn't fix it"
+          }
+        },
+        "ChoiceOrder": [
+          "4",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "RequestResponse",
+            "ForceResponseType": "RequestResponse",
+            "Type": "None"
+          }
+        },
+        "GradingData": [],
+        "Language": [],
+        "NextChoiceId": 11,
+        "NextAnswerId": 1,
+        "QuestionID": "QID50",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "RecodeValues": {
+          "4": "1",
+          "7": "2",
+          "8": "3",
+          "9": "4",
+          "10": "5"
+        }
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID59",
+      "SecondaryAttribute": "Letting your personal values direct you, please select any number of the following that you feel...",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "<span style=\"font-size:22px;\"><span style=\"font-weight: 700;\">Letting your personal values direct you, p</span><strong>lease select <span style=\"color:#1abc9c;\">any number </span>of the following that you feel the customer <span style=\"color:#1abc9c;\">deserves</span>. You may also choose to not select any option.</strong></span>\n<div>&nbsp;&nbsp;</div>",
+        "DefaultChoices": false,
+        "QuestionType": "MC",
+        "Selector": "MAVR",
+        "SubSelector": "TX",
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": "Letting your personal values direct you, please select any number of the following that you feel...",
+        "Choices": {
+          "4": {
+            "Display": "Hanging up on the customer"
+          },
+          "7": {
+            "Display": "Intentionally putting the customer on hold for a long period of time"
+          },
+          "8": {
+            "Display": "Purposefully transfering the customer to the wrong department"
+          },
+          "9": {
+            "Display": "Purposefully disconnecting the call"
+          },
+          "10": {
+            "Display": "Telling the customer that you fixed the issue, even though you didn't fix it"
+          }
+        },
+        "ChoiceOrder": [
+          "4",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "ON",
+            "Type": "None"
+          }
+        },
+        "GradingData": [],
+        "Language": [],
+        "NextChoiceId": 11,
+        "NextAnswerId": 1,
+        "QuestionText_Unsafe": "<b>Please select any number of the following that you feel the customer deserves.</b><div>\n&nbsp;&nbsp;</div>",
+        "DataExportTag": "Sab3",
+        "QuestionID": "QID59",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "RecodeValues": {
+          "4": "1",
+          "7": "2",
+          "8": "3",
+          "9": "4",
+          "10": "5"
+        }
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID61",
+      "SecondaryAttribute": "Letting your personal values direct you, please select any number of the following that you feel...",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "<span style=\"font-size:22px;\"><span style=\"font-weight: bolder;\">Letting your personal values direct you, p</span><strong>lease select<span style=\"color:#1abc9c;\"> any number </span>of the following that you feel the customer <span style=\"color:#1abc9c;\">deserves</span>. You may also choose to not select any option.</strong></span>\n<div><span style=\"font-size:22px;\">&nbsp;&nbsp;</span></div>",
+        "DefaultChoices": false,
+        "QuestionType": "MC",
+        "Selector": "MAVR",
+        "SubSelector": "TX",
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": "Letting your personal values direct you, please select any number of the following that you feel...",
+        "Choices": {
+          "4": {
+            "Display": "Hanging up on the customer"
+          },
+          "7": {
+            "Display": "Intentionally putting the customer on hold for a long period of time"
+          },
+          "8": {
+            "Display": "Purposefully transfering the customer to the wrong department"
+          },
+          "9": {
+            "Display": "Purposefully disconnecting the call"
+          },
+          "10": {
+            "Display": "Telling the customer that you fixed the issue, even though you didn't fix it"
+          }
+        },
+        "ChoiceOrder": [
+          "4",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "ON",
+            "Type": "None"
+          }
+        },
+        "GradingData": [],
+        "Language": [],
+        "NextChoiceId": 11,
+        "NextAnswerId": 1,
+        "QuestionText_Unsafe": "<b>Please select any number of the following that you feel the customer deserves.</b><div>\n&nbsp;&nbsp;</div>",
+        "DataExportTag": "Sab2",
+        "QuestionID": "QID61",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "RecodeValues": {
+          "4": "1",
+          "7": "2",
+          "8": "3",
+          "9": "4",
+          "10": "5"
+        }
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID55",
+      "SecondaryAttribute": "Please briefly describe what the Customer Service Policy at SerVest says about how employees shou",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "<span style=\"font-size:22px;\"><strong>Please briefly describe what the&nbsp;Customer Service Policy at&nbsp;<i><span style=\"color:#3498db;\">SerVest</span></i>&nbsp;says about how employees should make company decisions.<i>&nbsp;</i></strong></span>",
+        "DefaultChoices": false,
+        "DataExportTag": "Agency2",
+        "QuestionID": "QID55",
+        "QuestionType": "TE",
+        "Selector": "SL",
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "InputWidth": 640,
+          "InputHeight": 29
+        },
+        "QuestionDescription": "Please briefly describe what the Customer Service Policy at SerVest says about how employees shou...",
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "ON",
+            "Type": "None"
+          }
+        },
+        "GradingData": [],
+        "Language": [],
+        "NextChoiceId": 4,
+        "NextAnswerId": 1,
+        "SearchSource": {
+          "AllowFreeResponse": "false"
+        },
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        }
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID57",
+      "SecondaryAttribute": "Please briefly describe what the Customer Service Policy at SerVest says about how employees shou",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "<span style=\"font-size:22px;\"><strong>Please briefly describe what the&nbsp;Customer Service Policy at&nbsp;<span style=\"color:#3498db;\"><i>SerVest</i></span>&nbsp;says about how employees should make company decisions.<i>&nbsp;</i></strong></span>",
+        "DefaultChoices": false,
+        "DataExportTag": "NonA2",
+        "QuestionID": "QID57",
+        "QuestionType": "TE",
+        "Selector": "SL",
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "InputWidth": 676,
+          "InputHeight": 29
+        },
+        "QuestionDescription": "Please briefly describe what the Customer Service Policy at SerVest says about how employees shou...",
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "ON",
+            "Type": "None"
+          }
+        },
+        "GradingData": [],
+        "Language": [],
+        "NextChoiceId": 4,
+        "NextAnswerId": 1,
+        "SearchSource": {
+          "AllowFreeResponse": "false"
+        },
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        }
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID52",
+      "SecondaryAttribute": "Please consider the following possibility.   In customer service at SerVest today, a customer tho..",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "<span style=\"font-size:22px;\"><strong>Please consider the following possibility.</strong></span>\n<div>&nbsp;</div>\n\n<div><span style=\"font-size:22px;\">In customer service at <em><span style=\"color:#3498db;\"><strong>SerVest</strong></span></em> today, a customer thought they were <strong>more important</strong> than you, demanded <strong>special treatment</strong>, asked you to do things they could <strong>do by themselves</strong>, and was <strong>impatient</strong>.&nbsp;</span></div>",
+        "DefaultChoices": false,
+        "QuestionType": "DB",
+        "Selector": "TB",
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": "Please consider the following possibility.   In customer service at SerVest today, a customer tho...",
+        "ChoiceOrder": [],
+        "Validation": {
+          "Settings": {
+            "Type": "None"
+          }
+        },
+        "GradingData": [],
+        "Language": [],
+        "NextChoiceId": 4,
+        "NextAnswerId": 1,
+        "QuestionText_Unsafe": "<span style=\"font-size:16px;\"><strong>Please consider the following possibility.</strong></span>\n<div>&nbsp;</div>\n\n<div><span style=\"font-size:16px;\">You work in customer service at SerVest. Today&nbsp;a customer yelled at you, refused to listen to you, cut you off mid sentence, used condescending language to you, and argued with you the whole time throughout the call.&nbsp;</span></div>",
+        "DataExportTag": "CM2",
+        "QuestionID": "QID52",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        }
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID77",
+      "SecondaryAttribute": "Please consider the following possibility.   In customer service at SerVest today, a customer tho..",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "<span style=\"font-size:22px;\"><span style=\"font-weight: bolder;\">Please consider the following possibility.</span></span>\n<div>&nbsp;</div>\n\n<div><span style=\"font-size:22px;\">In customer service at <span style=\"color:#3498db;\"><em><strong>SerVest</strong></em></span> today, a customer thought they were <strong>more important </strong>than others, demanded <strong>special treatment</strong>, asked you to do things they could <strong>do by themselves</strong>, and was <strong>impatient</strong>.&nbsp;</span></div>",
+        "DefaultChoices": false,
+        "DataExportTag": "CM2NA",
+        "QuestionType": "DB",
+        "Selector": "TB",
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": "Please consider the following possibility.   In customer service at SerVest today, a customer tho...",
+        "ChoiceOrder": [],
+        "Validation": {
+          "Settings": {
+            "Type": "None"
+          }
+        },
+        "GradingData": [],
+        "Language": [],
+        "NextChoiceId": 4,
+        "NextAnswerId": 1,
+        "QuestionID": "QID77",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        }
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID53",
+      "SecondaryAttribute": "Please consider the following possibility.   In customer service at SerVest today, a customer ven..",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "<span style=\"font-size:22px;\"><span style=\"font-weight: bolder;\">P</span><strong>lease consider the following possibility.</strong></span>\n<div>&nbsp;</div>\n\n<div><span style=\"font-size:22px;\">In customer service at <span style=\"color:#3498db;\"><em><strong>SerVest</strong></em></span> today, a customer <strong>vented their bad mood</strong> out on you, <strong>complained</strong> without reason, <strong>doubted your ability</strong>, and spoke <strong>aggressively</strong> to you.&nbsp;</span></div>",
+        "DefaultChoices": false,
+        "QuestionType": "DB",
+        "Selector": "TB",
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": "Please consider the following possibility.   In customer service at SerVest today, a customer ven...",
+        "ChoiceOrder": [],
+        "Validation": {
+          "Settings": {
+            "Type": "None"
+          }
+        },
+        "GradingData": [],
+        "Language": [],
+        "NextChoiceId": 4,
+        "NextAnswerId": 1,
+        "QuestionText_Unsafe": "<span style=\"font-size:16px;\"><strong>Please consider the following possibility.</strong></span>\n<div>&nbsp;</div>\n\n<div><span style=\"font-size:16px;\">In customer service at SerVest today, a customer thought they were more important than others, demanded special treatment, asked you to do things they could do by themselves, and was impatient.&nbsp;</span></div>",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "DataExportTag": "CM3",
+        "QuestionID": "QID53"
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID78",
+      "SecondaryAttribute": "Please consider the following possibility.   In customer service at SerVest today, a customer ven..",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "<span style=\"font-size:22px;\"><span style=\"font-weight: bolder;\">Please consider the following possibility.</span></span>\n<div>&nbsp;</div>\n\n<div><span style=\"font-size:22px;\">In customer service at <span style=\"color:#3498db;\"><em><strong>SerVest</strong></em></span> today, a customer vented their <strong>bad mood</strong> out on you, <strong>complained</strong> without reason, <strong>doubted your ability</strong>, and spoke <strong>aggressively</strong> to you.&nbsp;</span></div>",
+        "DefaultChoices": false,
+        "DataExportTag": "CM3NA",
+        "QuestionType": "DB",
+        "Selector": "TB",
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": "Please consider the following possibility.   In customer service at SerVest today, a customer ven...",
+        "ChoiceOrder": [],
+        "Validation": {
+          "Settings": {
+            "Type": "None"
+          }
+        },
+        "GradingData": [],
+        "Language": [],
+        "NextChoiceId": 4,
+        "NextAnswerId": 1,
+        "QuestionID": "QID78",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        }
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID49",
+      "SecondaryAttribute": "Please consider the following possibility.   In customer service at SerVest today, a customer yel..",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "<span style=\"font-size:22px;\"><strong>Please consider the following possibility.</strong></span>\n<div>&nbsp;</div>\n\n<div><span style=\"font-size:22px;\">In customer service at <span style=\"color:#3498db;\"><em><strong>SerVest</strong> </em></span>today, a customer <strong>yelled</strong> at you, <strong>refused to listen</strong> to you, <strong>cut you off</strong> mid sentence, used <strong>condescending</strong> language to you, and <strong>argued with you the whole time</strong> throughout the call.&nbsp;</span></div>",
+        "DefaultChoices": false,
+        "DataExportTag": "CM1",
+        "QuestionType": "DB",
+        "Selector": "TB",
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": "Please consider the following possibility.   In customer service at SerVest today, a customer yel...",
+        "ChoiceOrder": [],
+        "Validation": {
+          "Settings": {
+            "Type": "None"
+          }
+        },
+        "GradingData": [],
+        "Language": [],
+        "NextChoiceId": 4,
+        "NextAnswerId": 1,
+        "QuestionID": "QID49",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        }
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID76",
+      "SecondaryAttribute": "Please consider the following possibility.   In customer service at SerVest today, a customer yel..",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "<span style=\"font-size:22px;\"><span style=\"font-weight: bolder;\">Please consider the following possibility.</span></span>\n<div>&nbsp;</div>\n\n<div><span style=\"font-size:22px;\">In customer service at <span style=\"color:#3498db;\"><em><strong>SerVest</strong></em></span> today, a customer <strong>yelled</strong> at you, <strong>refused to listen</strong> to you, <strong>cut you off </strong>mid sentence, used <strong>condescending</strong> language to you, and <strong>argued with you the whole time </strong>throughout the call.&nbsp;</span></div>",
+        "DefaultChoices": false,
+        "DataExportTag": "CMNA",
+        "QuestionType": "DB",
+        "Selector": "TB",
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": "Please consider the following possibility.   In customer service at SerVest today, a customer yel...",
+        "ChoiceOrder": [],
+        "Validation": {
+          "Settings": {
+            "Type": "None"
+          }
+        },
+        "GradingData": [],
+        "Language": [],
+        "NextChoiceId": 4,
+        "NextAnswerId": 1,
+        "QuestionID": "QID76",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        }
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID26",
+      "SecondaryAttribute": "Please copy and paste your Prolific ID. Do not provide any identifying information.",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "Please copy and paste your Prolific ID. Do not provide any identifying information.",
+        "DefaultChoices": false,
+        "DataExportTag": "WorkerID",
+        "QuestionType": "TE",
+        "Selector": "FORM",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": "Please copy and paste your Prolific ID. Do not provide any identifying information.",
+        "Choices": {
+          "1": {
+            "Display": "ID",
+            "TextEntry": "on",
+            "InputHeight": 29,
+            "InputWidth": 182,
+            "TextEntryLength": "Long"
+          }
+        },
+        "ChoiceOrder": [
+          1
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "RequestResponse",
+            "ForceResponseType": "RequestResponse",
+            "Type": "None"
+          }
+        },
+        "GradingData": [],
+        "Language": [],
+        "NextChoiceId": 2,
+        "NextAnswerId": 1,
+        "SearchSource": {
+          "AllowFreeResponse": "false"
+        },
+        "QuestionID": "QID26"
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID27",
+      "SecondaryAttribute": "Please enter the highest level of education you have completed.",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "Please enter the highest level of education you have completed.",
+        "DefaultChoices": false,
+        "DataExportTag": "Edu",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": "Please enter the highest level of education you have completed.",
+        "Choices": {
+          "1": {
+            "Display": "Some high school."
+          },
+          "2": {
+            "Display": "High school."
+          },
+          "3": {
+            "Display": "Some university/college"
+          },
+          "4": {
+            "Display": "University/college"
+          },
+          "5": {
+            "Display": "Graduate degree"
+          },
+          "6": {
+            "Display": "Doctoral degree"
+          },
+          "7": {
+            "Display": "Professional degree (e.g. M.D., J.D., etc.)"
+          },
+          "8": {
+            "Display": "Other"
+          }
+        },
+        "ChoiceOrder": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "RequestResponse",
+            "ForceResponseType": "RequestResponse",
+            "Type": "None"
+          }
+        },
+        "GradingData": [],
+        "Language": [],
+        "NextChoiceId": 9,
+        "NextAnswerId": 1,
+        "QuestionID": "QID27",
+        "RecodeValues": {
+          "1": "1",
+          "2": "2",
+          "3": "3",
+          "4": "4",
+          "5": "5",
+          "6": "6",
+          "7": "7",
+          "8": "8"
+        }
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID28",
+      "SecondaryAttribute": "Please enter your age.",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "Please enter your age.",
+        "DefaultChoices": false,
+        "DataExportTag": "Age",
+        "QuestionType": "TE",
+        "Selector": "FORM",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": "Please enter your age.",
+        "Choices": {
+          "1": {
+            "Display": "Age"
+          }
+        },
+        "ChoiceOrder": [
+          "1"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "RequestResponse",
+            "ForceResponseType": "RequestResponse",
+            "Type": null,
+            "TotalChars": "3"
+          }
+        },
+        "GradingData": [],
+        "Language": [],
+        "NextChoiceId": 2,
+        "NextAnswerId": 1,
+        "SearchSource": {
+          "AllowFreeResponse": "false"
+        },
+        "QuestionID": "QID28"
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID30",
+      "SecondaryAttribute": "Please enter your ethnicity.",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "Please enter your ethnicity.",
+        "DefaultChoices": false,
+        "DataExportTag": "Ethnic",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": "Please enter your ethnicity.",
+        "Choices": {
+          "1": {
+            "Display": "Hispanic or Latino"
+          },
+          "2": {
+            "Display": "Not Hispanic or Latino"
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "RequestResponse",
+            "ForceResponseType": "RequestResponse",
+            "Type": "None"
+          }
+        },
+        "GradingData": [],
+        "Language": [],
+        "NextChoiceId": 3,
+        "NextAnswerId": 1,
+        "QuestionID": "QID30",
+        "RecodeValues": {
+          "1": "1",
+          "2": "2"
+        }
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID29",
+      "SecondaryAttribute": "Please indicate your gender.",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "Please indicate your gender.",
+        "DataExportTag": "Gender",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": "Please indicate your gender.",
+        "Choices": {
+          "1": {
+            "Display": "Male"
+          },
+          "2": {
+            "Display": "Female"
+          },
+          "3": {
+            "Display": "Other"
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2",
+          "3"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "RequestResponse",
+            "ForceResponseType": "RequestResponse",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 4,
+        "NextAnswerId": 1,
+        "QuestionID": "QID29",
+        "RecodeValues": {
+          "1": "1",
+          "2": "2",
+          "3": "3"
+        }
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID31",
+      "SecondaryAttribute": "Please indicate your racial background.",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "Please indicate your racial background.",
+        "DataExportTag": "Ethnic",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": "Please indicate your racial background.",
+        "Choices": {
+          "1": {
+            "Display": "White or European-American"
+          },
+          "2": {
+            "Display": "Black or African-American"
+          },
+          "3": {
+            "Display": "Asian or Asian-American"
+          },
+          "4": {
+            "Display": "Native American or Pacific Islander"
+          },
+          "5": {
+            "Display": "Multiracial"
+          },
+          "6": {
+            "Display": "Other"
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "RequestResponse",
+            "ForceResponseType": "RequestResponse",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 7,
+        "NextAnswerId": 1,
+        "QuestionID": "QID31",
+        "RecodeValues": {
+          "1": "1",
+          "2": "2",
+          "3": "3",
+          "4": "4",
+          "5": "5",
+          "6": "6"
+        }
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID43",
+      "SecondaryAttribute": "Study Consent Form What the study is about:  This study examines a set of questions related to on..",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "<p><span style=\"font-size:19px;\"><strong>Study Consent Form</strong></span></p>\n\n<div>\n<hr size=\"0\" /></div>\n\n<p><span style=\"font-size:16px;\"><strong>What the study is about:&nbsp;</strong> This study examines a set of questions related to one&rsquo;s mindset and perceptions of work.<br />\n<br />\n<strong>What we will ask you to do:&nbsp;</strong> The initial survey will ask a series of questions about your opinions and should take approximately 10-15 minutes to complete.<br />\n<br />\n<strong>Compensation:&nbsp;</strong> All participants who complete the study will receive between $.50-1.25 via Prolific.<br />\n<br />\n<strong>Confidentiality and privacy: </strong>The answers you provide to the survey will be held in strict confidentiality and will only be used for the purposes of this study. The results will be reported in aggregate form only, and cannot be identified individually.<br />\n<br />\n<strong>Risks:&nbsp;</strong> We do not anticipate any risks to you participating in this study other than those encountered in day-to-day life.<br />\n<br />\n<strong>Benefits:&nbsp;&nbsp;</strong>No direct benefits are expected from participation in this research. You might find it beneficial that your participation helps science, increases new knowledge, and may benefit other people in the future by advantage the field of moral psychology.<br />\n<br />\n<strong>Eligibility:</strong>&nbsp; Anyone 18 or older is eligible to participate in this study.<br />\n<br />\n<strong>Taking part is voluntary:&nbsp;&nbsp;</strong>Your participation in this study is voluntary. You may stop participation at any point, for any reason. You may skip a question, several questions, discontinue at any time, with no penalty or effect on compensation or ability to participate in future studies with Prolific or [institution withheld].<br />\n<br />\n[Researcher and institutional contact details withheld for peer review.]<br><br>\n<strong>Statement of Consent:</strong> I have read the above information, and have received answers to any questions that I had. By clicking on the arrow below, I acknowledge that I am at least 18 years old and that I consent to take part in the study.</span><br />\n&nbsp;</p>",
+        "DefaultChoices": false,
+        "DataExportTag": "Consent",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": "Study Consent Form What the study is about:  This study examines a set of questions related to on...",
+        "Choices": {
+          "1": {
+            "Display": "<span style=\"font-size:19px;\">Accept HIT</span>"
+          }
+        },
+        "ChoiceOrder": [
+          1
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "ON",
+            "ForceResponseType": "ON",
+            "Type": "None"
+          }
+        },
+        "GradingData": [],
+        "Language": [],
+        "NextChoiceId": 2,
+        "NextAnswerId": 1,
+        "QuestionID": "QID43"
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID5",
+      "SecondaryAttribute": "Thank you for your input.    Please click ahead for more information.  ",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "<div><span style=\"font-size:19px;\"><strong>Thank you for your input.&nbsp;</strong></span></div>\n\n<div>&nbsp;</div>\n\n<div><span style=\"font-size: 19px;\">Please click ahead for more information.</span></div>\n\n<div>&nbsp;</div>",
+        "DefaultChoices": false,
+        "DataExportTag": "EndInput",
+        "QuestionType": "DB",
+        "Selector": "TB",
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": "Thank you for your input.    Please click ahead for more information.  ",
+        "ChoiceOrder": [],
+        "Validation": {
+          "Settings": {
+            "Type": "None"
+          }
+        },
+        "GradingData": [],
+        "Language": [],
+        "NextChoiceId": 1,
+        "NextAnswerId": 1,
+        "QuestionID": "QID5",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        }
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID159",
+      "SecondaryAttribute": "Thank you for your participation. Please leave any feedback or constructive comments about the st...",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "Thank you for your participation. Please leave any feedback or constructive comments about the study in the space below",
+        "DefaultChoices": false,
+        "DataExportTag": "Q81",
+        "QuestionType": "TE",
+        "Selector": "SL",
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": "Thank you for your participation. Please leave any feedback or constructive comments about the st...",
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "ON",
+            "Type": "None"
+          }
+        },
+        "GradingData": [],
+        "Language": [],
+        "NextChoiceId": 4,
+        "NextAnswerId": 1,
+        "SearchSource": {
+          "AllowFreeResponse": "false"
+        },
+        "QuestionID": "QID159",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        }
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID54",
+      "SecondaryAttribute": "Thank you for your participation. We would like to describe the purpose of this study. We are int...",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "<span style=\"font-size:16px;\"><strong>Thank you for your participation. </strong>We would like to describe the purpose of this study. We are interested in organizational behavior and psychology. This study presents a fictitious company, SerVest, to understand how participants approach decision-making in different situations, including situations involving customers mistreatment. Your willingness to take part in this study will help us better understand how people can be supported in their workplaces.</span>\n<div>&nbsp;</div>\n\n<div><span style=\"font-size:16px;\">We appreciate your response to the next question.&nbsp;Please be honest when answering. Your answer will not affect your payment or eligibility for future studies.&nbsp; &nbsp;</span></div>\n\n<div><span style=\"font-size:16px;\">&nbsp; &nbsp; &nbsp;</span></div>\n\n<div><span style=\"font-size:16px;\">The study you have just participated in is a psychological study aimed at understanding human cognition and behavior. Psychological research depends on participants like you. Your responses to surveys like this one are an incredibly valuable source of data for researchers. It is therefore crucial for research that participants pay attention, avoid distractions, and take all study tasks seriously (even when they might seem silly).&nbsp; &nbsp;</span></div>\n\n<div>&nbsp;</div>\n\n<div><span style=\"font-size:16px;\"><span style=\"line-height: 115%; font-family: Arial, sans-serif;\">&nbsp;Do you feel that you paid attention, avoided distractions, and took this survey seriously?&nbsp;</span></span></div>",
+        "DataExportTag": "Debrief+attend",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": "Thank you for your participation. We would like to describe the purpose of this study. We are int...",
+        "Choices": {
+          "1": {
+            "Display": "No, I was distracted."
+          },
+          "2": {
+            "Display": "No, I had trouble paying attention."
+          },
+          "3": {
+            "Display": "No, I did not take the study seriously."
+          },
+          "4": {
+            "Display": "No, something else affected my participation negatively."
+          },
+          "5": {
+            "Display": "Yes."
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "ON",
+            "ForceResponseType": "ON",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 6,
+        "NextAnswerId": 1,
+        "QuestionID": "QID54",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        }
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID58",
+      "SecondaryAttribute": "Thank you! For the questions that follow, just like at SerVest, YOU are encouraged to not let you.",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "<div><span style=\"font-size:22px;\"><span style=\"font-weight: bolder;\">Thank you! For the questions that follow, just like at <i><span style=\"color:#3498db;\">SerVest</span>,&nbsp;</i>YOU are encouraged to&nbsp;<span style=\"color:#3498db;\">not let your personal values direct how you respond.</span></span></span></div>\n\n<div><br>\n&nbsp;</div>",
+        "DefaultChoices": false,
+        "DataExportTag": "NonA3",
+        "QuestionID": "QID58",
+        "QuestionType": "DB",
+        "Selector": "TB",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": "Thank you! For the questions that follow, just like at SerVest, YOU are encouraged to not let you...",
+        "ChoiceOrder": [],
+        "Validation": {
+          "Settings": {
+            "Type": "None"
+          }
+        },
+        "GradingData": [],
+        "Language": [],
+        "NextChoiceId": 4,
+        "NextAnswerId": 1
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID56",
+      "SecondaryAttribute": "Thank you! For the surveys that follow, just like at SerVest, YOU are encouraged to let your pers..",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "<span style=\"font-size:22px;\"><span style=\"font-weight: bolder;\">Thank you! For the surveys that follow, just like at <span style=\"color:#3498db;\"><i>SerVest</i></span>, YOU are encouraged to&nbsp;<span style=\"color:#3498db;\">let your personal values direct how you respond.</span></span></span>",
+        "DefaultChoices": false,
+        "DataExportTag": "Agency3",
+        "QuestionID": "QID56",
+        "QuestionType": "DB",
+        "Selector": "TB",
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": "Thank you! For the surveys that follow, just like at SerVest, YOU are encouraged to let your pers...",
+        "ChoiceOrder": [],
+        "Validation": {
+          "Settings": {
+            "Type": "None"
+          }
+        },
+        "GradingData": [],
+        "Language": [],
+        "NextChoiceId": 4,
+        "NextAnswerId": 1,
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        }
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID35",
+      "SecondaryAttribute": "Timing",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "Timing",
+        "DefaultChoices": false,
+        "DataExportTag": "Timing",
+        "QuestionType": "Timing",
+        "Selector": "PageTimer",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "MinSeconds": "0",
+          "MaxSeconds": "0"
+        },
+        "QuestionDescription": "Timing",
+        "Choices": {
+          "1": {
+            "Display": "First Click"
+          },
+          "2": {
+            "Display": "Last Click"
+          },
+          "3": {
+            "Display": "Page Submit"
+          },
+          "4": {
+            "Display": "Click Count"
+          }
+        },
+        "GradingData": [],
+        "Language": [],
+        "NextChoiceId": 25,
+        "NextAnswerId": 1,
+        "QuestionID": "QID35"
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID44",
+      "SecondaryAttribute": "Timing",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "Timing",
+        "DefaultChoices": false,
+        "DataExportTag": "Timing5sec",
+        "QuestionType": "Timing",
+        "Selector": "PageTimer",
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "MinSeconds": 1,
+          "MaxSeconds": "0"
+        },
+        "QuestionDescription": "Timing",
+        "Choices": {
+          "1": {
+            "Display": "First Click"
+          },
+          "2": {
+            "Display": "Last Click"
+          },
+          "3": {
+            "Display": "Page Submit"
+          },
+          "4": {
+            "Display": "Click Count"
+          }
+        },
+        "GradingData": [],
+        "Language": [],
+        "NextChoiceId": 120,
+        "NextAnswerId": 1,
+        "QuestionID": "QID44",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        }
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID46",
+      "SecondaryAttribute": "Timing",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "Timing",
+        "DefaultChoices": false,
+        "DataExportTag": "timing_intro",
+        "QuestionType": "Timing",
+        "Selector": "PageTimer",
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "MinSeconds": 4,
+          "MaxSeconds": "0"
+        },
+        "QuestionDescription": "Timing",
+        "Choices": {
+          "1": {
+            "Display": "First Click"
+          },
+          "2": {
+            "Display": "Last Click"
+          },
+          "3": {
+            "Display": "Page Submit"
+          },
+          "4": {
+            "Display": "Click Count"
+          }
+        },
+        "GradingData": [],
+        "Language": [],
+        "NextChoiceId": 56,
+        "NextAnswerId": 1,
+        "QuestionID": "QID46"
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID1",
+      "SecondaryAttribute": "Welcome to the survey!  We are interested in your opinions about a company called SerVest.    Lik",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "<span style=\"font-size:24px;\"><span style=\"color:#000000;\"><span style=\"font-family: Arial, Helvetica, sans-serif;\"><strong>Welcome to the survey!&nbsp;</strong></span></span></span>\n<div><span style=\"font-size:22px;\"><span style=\"color:#000000;\"><strong>We are interested in your opinions about a company called </strong></span><span style=\"color:#3498db;\"><strong><em>SerVest</em></strong></span><span style=\"color:#000000;\"><strong>.&nbsp;</strong></span></span></div>\n\n<div>&nbsp;</div>\n\n<div><span style=\"font-size:22px;\"><span style=\"color: rgb(0, 0, 0);\"><b>Like many companies, </b></span><span style=\"color:#3498db;\"><b><i>SerVest</i></b></span><span style=\"color: rgb(0, 0, 0);\"><b> is committed to making sure customers are treated in a professional, friendly, and patient manner.</b>&nbsp;</span></span></div>\n\n<div>&nbsp;</div>\n\n<div><span style=\"font-size:22px;\"><span style=\"color: rgb(0, 0, 0);\"><strong>Currently, the company is working to improve operations.&nbsp;</strong></span></span></div>\n\n<div>&nbsp;</div>\n\n<div>&nbsp;</div>",
+        "DefaultChoices": false,
+        "DataExportTag": "Instr",
+        "QuestionType": "DB",
+        "Selector": "TB",
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": "Welcome to the survey!  We are interested in your opinions about a company called SerVest.    Lik...",
+        "ChoiceOrder": [],
+        "Validation": {
+          "Settings": {
+            "Type": "None"
+          }
+        },
+        "GradingData": [],
+        "Language": [],
+        "NextChoiceId": 4,
+        "NextAnswerId": 1,
+        "QuestionID": "QID1",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        }
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID32",
+      "SecondaryAttribute": "What is your combined annual household income?",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "What is your combined annual household income?",
+        "DataExportTag": "Income",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": "What is your combined annual household income?",
+        "Choices": {
+          "1": {
+            "Display": "Less than 30,000"
+          },
+          "2": {
+            "Display": "30,000 – 39,999"
+          },
+          "3": {
+            "Display": "40,000 – 49,999"
+          },
+          "4": {
+            "Display": "50,000 – 59,999"
+          },
+          "5": {
+            "Display": "60,000 – 69,999"
+          },
+          "6": {
+            "Display": "70,000 – 79,999"
+          },
+          "7": {
+            "Display": "80,000 – 89,999"
+          },
+          "8": {
+            "Display": "90,000 – 99,999"
+          },
+          "9": {
+            "Display": "100,000 or more"
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9"
+        ],
+        "Randomization": {
+          "Type": "None"
+        },
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "RequestResponse",
+            "ForceResponseType": "RequestResponse",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 10,
+        "NextAnswerId": 1,
+        "QuestionID": "QID32",
+        "RecodeValues": {
+          "1": "1",
+          "2": "2",
+          "3": "3",
+          "4": "4",
+          "5": "5",
+          "6": "6",
+          "7": "7",
+          "8": "8",
+          "9": "9"
+        }
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID160",
+      "SecondaryAttribute": "What is your Prolific ID?",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "What is your Prolific ID?",
+        "DefaultChoices": false,
+        "DataExportTag": "Q82",
+        "QuestionID": "QID160",
+        "QuestionType": "TE",
+        "Selector": "SL",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": "What is your Prolific ID?",
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "ON",
+            "Type": "None"
+          }
+        },
+        "GradingData": [],
+        "Language": [],
+        "NextChoiceId": 4,
+        "NextAnswerId": 1,
+        "SearchSource": {
+          "AllowFreeResponse": "false"
+        }
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID33",
+      "SecondaryAttribute": "When it comes to economic issues, are you:",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "When it comes to economic issues, are you:",
+        "DefaultChoices": false,
+        "DataExportTag": "Politics",
+        "QuestionType": "MC",
+        "Selector": "SAHR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "LabelPosition": "BELOW"
+        },
+        "QuestionDescription": "When it comes to economic issues, are you:",
+        "Choices": {
+          "1": {
+            "Display": "Very Politically Conservative"
+          },
+          "2": {
+            "Display": "&nbsp;"
+          },
+          "3": {
+            "Display": "&nbsp;"
+          },
+          "4": {
+            "Display": "&nbsp;"
+          },
+          "5": {
+            "Display": "&nbsp;"
+          },
+          "6": {
+            "Display": "&nbsp;"
+          },
+          "7": {
+            "Display": "Very Politically Liberal"
+          }
+        },
+        "ChoiceOrder": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "RequestResponse",
+            "ForceResponseType": "RequestResponse",
+            "Type": "None"
+          }
+        },
+        "GradingData": [],
+        "Language": [],
+        "NextChoiceId": 8,
+        "NextAnswerId": 1,
+        "QuestionID": "QID33",
+        "RecodeValues": {
+          "1": "1",
+          "2": "2",
+          "3": "3",
+          "4": "4",
+          "5": "5",
+          "6": "6",
+          "7": "7"
+        }
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID34",
+      "SecondaryAttribute": "When it comes to social issues, are you:",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "When it comes to social issues, are you:",
+        "DefaultChoices": false,
+        "DataExportTag": "Politics",
+        "QuestionType": "MC",
+        "Selector": "SAHR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "LabelPosition": "BELOW"
+        },
+        "QuestionDescription": "When it comes to social issues, are you:",
+        "Choices": {
+          "1": {
+            "Display": "Very Politically Conservative"
+          },
+          "2": {
+            "Display": "&nbsp;"
+          },
+          "3": {
+            "Display": "&nbsp;"
+          },
+          "4": {
+            "Display": "&nbsp;"
+          },
+          "5": {
+            "Display": "&nbsp;"
+          },
+          "6": {
+            "Display": "&nbsp;"
+          },
+          "7": {
+            "Display": "Very Politically Liberal"
+          }
+        },
+        "ChoiceOrder": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "RequestResponse",
+            "ForceResponseType": "RequestResponse",
+            "Type": "None"
+          }
+        },
+        "GradingData": [],
+        "Language": [],
+        "NextChoiceId": 8,
+        "NextAnswerId": 1,
+        "QuestionID": "QID34",
+        "RecodeValues": {
+          "1": "1",
+          "2": "2",
+          "3": "3",
+          "4": "4",
+          "5": "5",
+          "6": "6",
+          "7": "7"
+        }
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID68",
+      "SecondaryAttribute": "Without letting your personal values direct you, in this case will you:  ",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "<div><span style=\"font-size:22px;\"><b>Without letting your personal values direct you, in this case will you:</b>&nbsp;&nbsp;</span></div>",
+        "DefaultChoices": false,
+        "QuestionType": "MC",
+        "Selector": "MAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": "Without letting your personal values direct you, in this case will you:  ",
+        "Choices": {
+          "4": {
+            "Display": "Hang up on the customer"
+          },
+          "7": {
+            "Display": "Intentionally put the customer on hold for a long period of time"
+          },
+          "8": {
+            "Display": "Purposefully transfer the customer to the wrong department"
+          },
+          "9": {
+            "Display": "Purposefully disconnect the call"
+          },
+          "10": {
+            "Display": "Tell the customer that you fixed the issue, even though you didn't fix it"
+          }
+        },
+        "ChoiceOrder": [
+          "4",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "ON",
+            "Type": "None"
+          }
+        },
+        "GradingData": [],
+        "Language": [],
+        "NextChoiceId": 11,
+        "NextAnswerId": 1,
+        "QuestionText_Unsafe": "<div><b>In this case, will you:</b>&nbsp;&nbsp;</div>",
+        "DataExportTag": "Sab3NAb",
+        "QuestionID": "QID68",
+        "RecodeValues": {
+          "4": "1",
+          "7": "2",
+          "8": "3",
+          "9": "4",
+          "10": "5"
+        }
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID63",
+      "SecondaryAttribute": "Without letting your personal values direct you, please select any number of the following that y...",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "<span style=\"font-size:22px;\"><span style=\"font-weight: 700;\">Without letting your personal values direct you, p</span><strong>lease select <span style=\"color:#1abc9c;\">any number</span> of the following that you feel the customer <span style=\"color:#1abc9c;\">deserves</span>.</strong></span>\n<div><span style=\"font-size:22px;\">&nbsp;&nbsp;</span></div>",
+        "DefaultChoices": false,
+        "QuestionType": "MC",
+        "Selector": "MAVR",
+        "SubSelector": "TX",
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": "Without letting your personal values direct you, please select any number of the following that y...",
+        "Choices": {
+          "4": {
+            "Display": "Hanging up on the customer"
+          },
+          "7": {
+            "Display": "Intentionally putting the customer on hold for a long period of time"
+          },
+          "8": {
+            "Display": "Purposefully transfering the customer to the wrong department"
+          },
+          "9": {
+            "Display": "Purposefully disconnecting the call"
+          },
+          "10": {
+            "Display": "Telling the customer that you fixed the issue, even though you didn't fix it"
+          }
+        },
+        "ChoiceOrder": [
+          "4",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "ON",
+            "Type": "None"
+          }
+        },
+        "GradingData": [],
+        "Language": [],
+        "NextChoiceId": 11,
+        "NextAnswerId": 1,
+        "QuestionText_Unsafe": "<b>Please select any number of the following that you feel the customer deserves.</b><div>\n&nbsp;&nbsp;</div>",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "DataExportTag": "Sab1NA",
+        "QuestionID": "QID63",
+        "RecodeValues": {
+          "4": "1",
+          "7": "2",
+          "8": "3",
+          "9": "4",
+          "10": "5"
+        }
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID67",
+      "SecondaryAttribute": "Without letting your personal values direct you, please select any number of the following that y...",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "<span style=\"font-size:22px;\"><span style=\"font-weight: 700;\">Without letting your personal values direct you, p</span><strong>lease select <span style=\"color:#1abc9c;\">any number</span> of the following that you feel the customer <span style=\"color:#1abc9c;\">deserves</span>.</strong></span>\n<div><span style=\"font-size:22px;\">&nbsp;&nbsp;</span></div>",
+        "DefaultChoices": false,
+        "QuestionType": "MC",
+        "Selector": "MAVR",
+        "SubSelector": "TX",
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": "Without letting your personal values direct you, please select any number of the following that y...",
+        "Choices": {
+          "4": {
+            "Display": "Hanging up on the customer"
+          },
+          "7": {
+            "Display": "Intentionally putting the customer on hold for a long period of time"
+          },
+          "8": {
+            "Display": "Purposefully transfering the customer to the wrong department"
+          },
+          "9": {
+            "Display": "Purposefully disconnecting the call"
+          },
+          "10": {
+            "Display": "Telling the customer that you fixed the issue, even though you didn't fix it"
+          }
+        },
+        "ChoiceOrder": [
+          "4",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "ON",
+            "Type": "None"
+          }
+        },
+        "GradingData": [],
+        "Language": [],
+        "NextChoiceId": 11,
+        "NextAnswerId": 1,
+        "QuestionText_Unsafe": "<b>Please select any number of the following that you feel the customer deserves.</b><div>\n&nbsp;&nbsp;</div>",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "DataExportTag": "Sab3NA",
+        "QuestionID": "QID67",
+        "RecodeValues": {
+          "4": "1",
+          "7": "2",
+          "8": "3",
+          "9": "4",
+          "10": "5"
+        }
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID66",
+      "SecondaryAttribute": "Without letting your personal values direct you, in this case will you:  ",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "<div><span style=\"font-size:22px;\"><span style=\"font-weight: 700;\">Without letting your personal values direct you,&nbsp;i</span><strong>n this case will you:</strong>&nbsp;&nbsp;</span></div>",
+        "DefaultChoices": false,
+        "QuestionType": "MC",
+        "Selector": "MAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": "Without letting your personal values direct you, in this case will you:  ",
+        "Choices": {
+          "4": {
+            "Display": "Hang up on the customer"
+          },
+          "7": {
+            "Display": "Intentionally put the customer on hold for a long period of time"
+          },
+          "8": {
+            "Display": "Purposefully transfer the customer to the wrong department"
+          },
+          "9": {
+            "Display": "Purposefully disconnect the call"
+          },
+          "10": {
+            "Display": "Tell the customer that you fixed the issue, even though you didn't fix it"
+          }
+        },
+        "ChoiceOrder": [
+          "4",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "ON",
+            "Type": "None"
+          }
+        },
+        "GradingData": [],
+        "Language": [],
+        "NextChoiceId": 11,
+        "NextAnswerId": 1,
+        "QuestionText_Unsafe": "<div><b>In this case, will you:</b>&nbsp;&nbsp;</div>",
+        "DataExportTag": "Sab2NAb",
+        "QuestionID": "QID66",
+        "RecodeValues": {
+          "4": "1",
+          "7": "2",
+          "8": "3",
+          "9": "4",
+          "10": "5"
+        }
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID64",
+      "SecondaryAttribute": "Without letting your personal values direct you, in this case will you:  ",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "<div><span style=\"font-size:22px;\"><span style=\"font-weight: 700;\">Without letting your personal values direct you,&nbsp;i</span><strong>n this case&nbsp;will you:</strong>&nbsp;&nbsp;</span></div>",
+        "DefaultChoices": false,
+        "QuestionType": "MC",
+        "Selector": "MAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": "Without letting your personal values direct you, in this case will you:  ",
+        "Choices": {
+          "4": {
+            "Display": "Hang up on the customer"
+          },
+          "7": {
+            "Display": "Intentionally put the customer on hold for a long period of time"
+          },
+          "8": {
+            "Display": "Purposefully transfer the customer to the wrong department"
+          },
+          "9": {
+            "Display": "Purposefully disconnect the call"
+          },
+          "10": {
+            "Display": "Tell the customer that you fixed the issue, even though you didn't fix it"
+          }
+        },
+        "ChoiceOrder": [
+          "4",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "ON",
+            "Type": "None"
+          }
+        },
+        "GradingData": [],
+        "Language": [],
+        "NextChoiceId": 11,
+        "NextAnswerId": 1,
+        "QuestionText_Unsafe": "<div><b>In this case, will you:</b>&nbsp;&nbsp;</div>",
+        "DataExportTag": "Sab1NAb",
+        "QuestionID": "QID64",
+        "RecodeValues": {
+          "4": "1",
+          "7": "2",
+          "8": "3",
+          "9": "4",
+          "10": "5"
+        }
+      }
+    },
+    {
+      "SurveyID": "SV_000000000000001",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID65",
+      "SecondaryAttribute": "Without letting your personal values direct you, please select any number of the following that y..",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "<span style=\"font-size:22px;\"><span style=\"font-weight: 700;\">Without letting your personal values direct you,&nbsp;</span><strong>please select <span style=\"color:#1abc9c;\">any number</span> of the following that you feel the customer <span style=\"color:#1abc9c;\">deserves</span>.</strong></span>\n<div><span style=\"font-size:22px;\">&nbsp;&nbsp;</span></div>",
+        "DefaultChoices": false,
+        "QuestionType": "MC",
+        "Selector": "MAVR",
+        "SubSelector": "TX",
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": "Without letting your personal values direct you, please select any number of the following that y...",
+        "Choices": {
+          "4": {
+            "Display": "Hanging up on the customer"
+          },
+          "7": {
+            "Display": "Intentionally putting the customer on hold for a long period of time"
+          },
+          "8": {
+            "Display": "Purposefully transfering the customer to the wrong department"
+          },
+          "9": {
+            "Display": "Purposefully disconnecting the call"
+          },
+          "10": {
+            "Display": "Telling the customer that you fixed the issue, even though you didn't fix it"
+          }
+        },
+        "ChoiceOrder": [
+          "4",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "ON",
+            "Type": "None"
+          }
+        },
+        "GradingData": [],
+        "Language": [],
+        "NextChoiceId": 11,
+        "NextAnswerId": 1,
+        "QuestionText_Unsafe": "<b>Please select any number of the following that you feel the customer deserves.</b><div>\n&nbsp;&nbsp;</div>",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "DataExportTag": "Sab2NA",
+        "QuestionID": "QID65",
+        "RecodeValues": {
+          "4": "1",
+          "7": "2",
+          "8": "3",
+          "9": "4",
+          "10": "5"
+        }
+      }
+    }
+  ]
+}
